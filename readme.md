@@ -1,4 +1,4 @@
-# Daily Tech Trends ![Static Badge](https://img.shields.io/badge/version-latest_updated_(2026/12/08)-725236)
+# Daily Tech Trends ![Static Badge](https://img.shields.io/badge/version-latest_updated_(2026/12/09)-725236)
 Hi there , It's `Ah-Young Jang` 👋
 
 📘 How well-informed are you about latest trends in the <b>Web and Tech Field</b>?
@@ -70,662 +70,710 @@ Get more useful information conveniently right here. 🤓
 
 
 <h1><a href=https://medium.com/tag/artificial-intelligence/recommended target="_blank" rel="noopener noreferrer">Artificial Intelligence</a></h1>
-<h3>1. Your AI Shopping Assistant Works for the Shop. Budget Christmas Yourself. - <a href="https://medium.com/@philamwata/your-ai-shopping-assistant-works-for-the-shop-budget-christmas-yourself-afb154afddb5?source=rss------artificial_intelligence-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>1. Whilst artificial intelligence is already used by many industries to analyse, automate and decide… - <a href="https://medium.com/@psai77602/whilst-artificial-intelligence-is-already-used-by-many-industries-to-analyse-automate-and-decide-9a08b09da1b0?source=rss------artificial_intelligence-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
-✍️ **posted by `Philip Amwata`**
+✍️ **posted by `Psai`**
 
-<blockquote>Last holiday season, traffic from AI chatbots to US retail sites rose 693%, according to Adobe. Shoppers spent a record $257.8 billion…
+<blockquote>Physical environments such as manufacturing plants, warehouses and construction sites can benefit from intelligent systems — for example…
 Continue reading on Medium »</blockquote>
 
-<h3>2. Droven.io Platform: What It Is and Who It Is For in 2026–2027 - <a href="https://medium.com/@ranashahidaslam9/droven-io-platform-what-it-is-and-who-it-is-for-in-2026-2027-dc8ebdd628f8?source=rss------artificial_intelligence-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>2. Content Marketing and Copywriting Skills You Build in a Digital Marketing Course in Pune - <a href="https://medium.com/@boston.mahanta/content-marketing-and-copywriting-skills-you-build-in-a-digital-marketing-course-in-pune-2cb2d57416c1?source=rss------artificial_intelligence-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
-✍️ **posted by `Shahid Aslam`**
+✍️ **posted by `Mahanta_18`**
 
-<blockquote>A simple, honest guide for US readers who are confused about Droven.io
+<blockquote>More than just having a web presence, businesses require content that is helpful to customers and answers their questions. Content plays a…
 Continue reading on Medium »</blockquote>
 
-<h3>3. The Hidden Data Leakage That Makes Machine Learning Models Look Smarter Than They Are - <a href="https://ai.plainenglish.io/the-hidden-data-leakage-that-makes-machine-learning-models-look-smarter-than-they-are-21927430f77f?source=rss------artificial_intelligence-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>3. Will an AI buyer have to name your company in its EU training data summary? - <a href="https://medium.com/@chanceryhudson/will-an-ai-buyer-have-to-name-your-company-in-its-eu-training-data-summary-e7d98d567ed1?source=rss------artificial_intelligence-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
-✍️ **posted by `Jeevesh`**
+✍️ **posted by `Chancery Hudson`**
 
-<blockquote>Small mistakes can make machine learning models look smarter than they really are.
-Continue reading on Artificial Intelligence in Plain English »</blockquote>
-
-<h3>4. AI Agent Orchestration and How It Coordinates Multi-Agent Workflows - <a href="https://medium.com/@marketing_30607/ai-agent-orchestration-and-how-it-coordinates-multi-agent-workflows-ecfb23c1fda6?source=rss------artificial_intelligence-5" target="_blank" rel="noopener noreferrer">link</a></h3>
-
-✍️ **posted by `Xaltius`**
-
-<blockquote>What is AI agent orchestration?
+<blockquote>What Article 53 of the EU AI Act asks of general purpose AI model providers, how the template treats licensed data, and what to agree…
 Continue reading on Medium »</blockquote>
 
-<h3>5. How AI Is Transforming Azure DevOps and DevSecOps in 2027 - <a href="https://medium.com/@kalyanvisualpath/how-ai-is-transforming-azure-devops-and-devsecops-in-2027-da9cc168d999?source=rss------artificial_intelligence-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>4. AI Found Weaknesses in the Cryptography That Protects the Internet. - <a href="https://medium.com/@Kittiphon_Kamnuan/ai-found-weaknesses-in-the-cryptography-that-protects-the-internet-64402f763380?source=rss------artificial_intelligence-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
-✍️ **posted by `Kalyanvisualpath`**
+✍️ **posted by `Kittiphon Kamnuan`**
 
-<blockquote>Azure DevOps, DevSecOps & AI Career Guide for 2027
+<blockquote>Two stories that got mixed up, the gap hybrid key exchange can’t close, and what to check in your TLS, SSH, JWT and libraries
 Continue reading on Medium »</blockquote>
 
-<h3>6. I built an AI agent. Here is what I would ask before you buy one - <a href="https://medium.com/@wernerotto/i-built-an-ai-agent-here-is-what-i-would-ask-before-you-buy-one-989a28cb3182?source=rss------artificial_intelligence-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>5. AI Didn’t Replace Writers. It Made Readers Stop Trusting Us. - <a href="https://medium.com/the-daily-draft/ai-didnt-replace-writers-it-made-readers-stop-trusting-us-2a92909bd25f?source=rss------artificial_intelligence-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
-✍️ **posted by `Lutenant`**
+✍️ **posted by `Philip S. Naudus`**
 
-<blockquote>Demos run on happy paths. Your business runs on ordinary Tuesdays, so ask these five questions first.
+<blockquote>Reading online has started to feel like checking IDs at the door
+Continue reading on The Daily Draft »</blockquote>
+
+<h3>6. Freedom for Whom? The Contradictions in Western Technology Policy - <a href="https://medium.com/@baberrehman26/freedom-for-whom-the-contradictions-in-western-technology-policy-b75ce57debdf?source=rss------artificial_intelligence-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+
+✍️ **posted by `Baber Rehman`**
+
+<blockquote>When governments champion open exchange but restrict access to powerful technologies, their stated principles deserve scrutiny.
 Continue reading on Medium »</blockquote>
 
-<h3>7. Stripe: the payments company betting on a buyer that is not a person - <a href="https://gamalkotobna.medium.com/stripe-the-payments-company-betting-on-a-buyer-that-is-not-a-person-ea1ab723f29d?source=rss------artificial_intelligence-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>7. Nano Banana 3 Is Changing AI Image Generation Forever. Here’s Why? - <a href="https://medium.com/techieahead/nano-banana-3-is-changing-ai-image-generation-forever-heres-why-072738a07e3d?source=rss------artificial_intelligence-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
-✍️ **posted by `Mohammad Gamal`**
+✍️ **posted by `Aditi Saxena`**
 
-<blockquote>A reported tender offer above $200 billion would make it one of the most valuable private companies in the world. The bet underneath is…
-Continue reading on Medium »</blockquote>
+<blockquote>Discover how Google’s Nano Banana 3 is transforming AI-powered image creation with smarter editing, editable layers, stunning visuals, and…
+Continue reading on TechieAhead »</blockquote>
 
 <br/>
 <h1><a href=https://medium.com/tag/ai-agent/recommended target="_blank" rel="noopener noreferrer">AI Agent</a></h1>
-<h3>1. The $100,000 AI Autopsy: Why “Vibe-Coding” is Bankrupting Startups in 2027 - <a href="https://thush97.medium.com/the-100-000-ai-autopsy-why-vibe-coding-is-bankrupting-startups-in-2027-eb8e1637a6ef?source=rss------ai_agent-5" target="_blank" rel="noopener noreferrer">link</a></h3>
-
-✍️ **posted by `Thushara`**
-
-<blockquote>A Global CTO Audit: The hidden operational debts of AI-generated software — from runaway cloud bills and AI agent security breaches to the…
-Continue reading on Medium »</blockquote>
-
-<h3>2. AI Agent Orchestration and How It Coordinates Multi-Agent Workflows - <a href="https://medium.com/@marketing_30607/ai-agent-orchestration-and-how-it-coordinates-multi-agent-workflows-ecfb23c1fda6?source=rss------ai_agent-5" target="_blank" rel="noopener noreferrer">link</a></h3>
-
-✍️ **posted by `Xaltius`**
-
-<blockquote>What is AI agent orchestration?
-Continue reading on Medium »</blockquote>
-
-<h3>3. Agentic Analytics: When AI Agents Start Doing the Analysis, the Hard Part Isn’t the AI - <a href="https://medium.com/@recep.zengin908/agentic-analytics-when-ai-agents-start-doing-the-analysis-the-hard-part-isnt-the-ai-08-aral%C4%B1k-90c561706d0a?source=rss------ai_agent-5" target="_blank" rel="noopener noreferrer">link</a></h3>
-
-✍️ **posted by `Recep Zengin`**
-
-<blockquote>This image was created using an AI image creation program.
-Continue reading on Medium »</blockquote>
-
-<h3>4. Why AI Agents Will Be Important for Online Businesses in 2027 - <a href="https://medium.com/@wpbotpro/why-ai-agents-will-be-important-for-online-businesses-in-2027-4824f9ded1e0?source=rss------ai_agent-5" target="_blank" rel="noopener noreferrer">link</a></h3>
-
-✍️ **posted by `WPBot Pro`**
-
-<blockquote>AI agents are already visiting your website. This holiday season they barely bought anything. That gap is exactly why 2027 is the year to…
-Continue reading on Medium »</blockquote>
-
-<h3>5. Break Your LangGraph Agent into Small Parts: Parallel Nodes and Subgraphs - <a href="https://medium.com/@matif2k13/break-your-langgraph-agent-into-small-parts-parallel-nodes-and-subgraphs-33837c6645b5?source=rss------ai_agent-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>1. Build a Team of LangGraph Agents: The Supervisor Pattern - <a href="https://medium.com/@matif2k13/build-a-team-of-langgraph-agents-the-supervisor-pattern-5a5657c9a502?source=rss------ai_agent-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
 ✍️ **posted by `Mohammad Atif`**
 
-<blockquote>Dec 8, 2026 · @Mohammad atif
+<blockquote>Part 13: one supervisor, three specialist agents
 Continue reading on Medium »</blockquote>
 
-<h3>6. Daylight’s $80M Bet (Nov 2026): AI Agents Are Now Running Your Security Operations — What It Costs… - <a href="https://medium.com/@techverdict/daylights-80m-bet-nov-2026-ai-agents-are-now-running-your-security-operations-what-it-costs-b7060fcdfa44?source=rss------ai_agent-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>2. Send the Retrieved Context to an AI Model and Generate an Answer Based on It - <a href="https://medium.com/codetodeploy/send-the-retrieved-context-to-an-ai-model-and-generate-an-answer-based-on-it-e543428a013f?source=rss------ai_agent-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
-✍️ **posted by `Muhammad Israr`**
+✍️ **posted by `learn with her`**
 
-<blockquote>Disclosure: This article was created with AI assistance — AI tools helped with research, drafting, and fact-checking. Affiliate disclosure…
+<blockquote>Imagine building an AI assistant that can answer questions about hundreds of documents.
+Continue reading on CodeToDeploy »</blockquote>
+
+<h3>3. 7 Mistakes to Avoid When Designing CNC Machined Parts from 6061 Aluminum Plate - <a href="https://huashang.medium.com/7-mistakes-to-avoid-when-designing-cnc-machined-parts-from-6061-aluminum-plate-5b3d44747bec?source=rss------ai_agent-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+
+✍️ **posted by `KINGKA`**
+
+<blockquote>How engineers and OEM manufacturers can improve machining accuracy, reduce production risks and achieve consistent quality in aluminum…
 Continue reading on Medium »</blockquote>
 
-<h3>7. Graphon’s $35M Bet (Nov 2026): The Persistent-Memory Layer for AI Agents — What It Is, What It… - <a href="https://medium.com/@techverdict/graphons-35m-bet-nov-2026-the-persistent-memory-layer-for-ai-agents-what-it-is-what-it-908080be4804?source=rss------ai_agent-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>4. Gebrakan Awal Kepala Rutan, Perkuat Pengamanan Rutan Cipinang Lewat Sidak Gabungan Bersama APH - <a href="https://portiersembilan.medium.com/gebrakan-awal-kepala-rutan-perkuat-pengamanan-rutan-cipinang-lewat-sidak-gabungan-bersama-aph-723c471c4ae6?source=rss------ai_agent-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
-✍️ **posted by `Muhammad Israr`**
+✍️ **posted by `Portier Sembilan`**
 
-<blockquote>Disclosure: This article was created with AI assistance — AI tools helped with research, drafting, and fact-checking. Affiliate disclosure…
+<blockquote>sumber gambar: humas rutan cipinang
 Continue reading on Medium »</blockquote>
 
-<h3>8. Why AI Agent Runtime Monitoring Is Essential for Enterprise Security - <a href="https://medium.com/@adeptivai/why-ai-agent-runtime-monitoring-is-essential-for-enterprise-security-8aa50bfe0a41?source=rss------ai_agent-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>5. When AI Starts Taking Actions, Trust Becomes the Product - <a href="https://medium.com/@ramdarsh07/when-ai-starts-taking-actions-trust-becomes-the-product-0f526b2dcd5f?source=rss------ai_agent-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
-✍️ **posted by `Adeptiv AI`**
+✍️ **posted by `Ramdarsh`**
 
-<blockquote>AI agents no longer just answer questions. They call tools, touch data and take actions on their own.
+<blockquote>Day 4 of 5: Skills that matter in the AI era
+Continue reading on Medium »</blockquote>
+
+<h3>6. Why Your GPU Liquid Cooling System May Not Be Performing as Expected - <a href="https://huashang.medium.com/why-your-gpu-liquid-cooling-system-may-not-be-performing-as-expected-2e3b90a79938?source=rss------ai_agent-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+
+✍️ **posted by `KINGKA`**
+
+<blockquote>How to identify thermal bottlenecks, improve cooling efficiency, and make better engineering decisions for high-performance GPU…
+Continue reading on Medium »</blockquote>
+
+<h3>7. Beyond Prompt Engineering: Why Your Next AI Project Shouldn’t Start with an Empty Chat - <a href="https://medium.com/@araceli.fradejas/beyond-prompt-engineering-why-your-next-ai-project-shouldnt-start-with-an-empty-chat-2fcf85445295?source=rss------ai_agent-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+
+✍️ **posted by `Araceli Fradejas Muñoz`**
+
+<blockquote>Five Anthropic repositories and a reflection on the evolution of AI engineering.
+Continue reading on Medium »</blockquote>
+
+<h3>8. AI Form Filling: What It Actually Does, and Where It Still Fails - <a href="https://medium.com/@hdummuwbgtdxvvwzf0/ai-form-filling-what-it-actually-does-and-where-it-still-fails-267167a1b4ed?source=rss------ai_agent-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+
+✍️ **posted by `PluginX`**
+
+<blockquote>AI can fill a form in seconds — and quietly get three fields wrong.
+Continue reading on Medium »</blockquote>
+
+<h3>9. Agents That Remember and Are Governed: Memory in Lakebase, Control in Unity Gateway - <a href="https://medium.com/@vikasrajpoot2095/agents-that-remember-and-are-governed-memory-in-lakebase-control-in-unity-gateway-ead77a9e2dfb?source=rss------ai_agent-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+
+✍️ **posted by `Vikas Singh`**
+
+<blockquote>Why agents stall between demo and production
 Continue reading on Medium »</blockquote>
 
 <br/>
 <h1><a href=https://medium.com/tag/programming/recommended target="_blank" rel="noopener noreferrer">Programming</a></h1>
-<h3>1. An AI added 200 proofs to a shared maths library. Each one is about 20 times longer than a human’s - <a href="https://medium.com/@asish_kumar/an-ai-added-200-proofs-to-a-shared-maths-library-each-one-is-about-20-times-longer-than-a-humans-7ed207f2a208?source=rss------programming-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>1. AI Assistants Are Living Off the Stack Overflow Archive - <a href="https://medium.com/@lycore/ai-assistants-are-living-off-the-stack-overflow-archive-4a970b8a8cb9?source=rss------programming-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
-✍️ **posted by `Asish kumar`**
+✍️ **posted by `Lycore`**
 
-<blockquote>A typical AI-written proof leans on 970 little helper statements. 93% of them are used exactly once, then never again.
+<blockquote>Opinion: Stack Overflow now gets about 1,000 new questions a month. Nothing has replaced it, so teams must write down what they learn.
 Continue reading on Medium »</blockquote>
 
-<h3>2. Why Your To-Do List Never Ends: A Calm Guide to Time Management and Self-Organization - <a href="https://medium.com/@digitalshopnet57/why-your-to-do-list-never-ends-a-calm-guide-to-time-management-and-self-organization-d73709a54ada?source=rss------programming-5" target="_blank" rel="noopener noreferrer">link</a></h3>
-
-✍️ **posted by `Digitalshopnet`**
-
-<blockquote>If your days feel busy from morning to night yet your most important goals still get pushed to tomorrow, you are not alone. Across…
-Continue reading on Medium »</blockquote>
-
-<h3>3. How Can a Search Engine Find the Right Document When You Use the Wrong Words? - <a href="https://medium.com/data-science-collective/how-can-a-search-engine-find-the-right-document-when-you-use-the-wrong-words-13c7d140135c?source=rss------programming-5" target="_blank" rel="noopener noreferrer">link</a></h3>
-
-✍️ **posted by `Ekta Soni`**
-
-<blockquote>The mathematics behind Latent Semantic Analysis.
-Continue reading on Data Science Collective »</blockquote>
-
-<h3>4. BONC Network — World’s Largest B2B Digital Networking Ecosystem - <a href="https://medium.com/@bonnetwork.work/bonc-network-worlds-largest-b2b-digital-networking-ecosystem-a78959a44e5c?source=rss------programming-5" target="_blank" rel="noopener noreferrer">link</a></h3>
-
-✍️ **posted by `boncnetwork`**
-
-<blockquote>How Professionals Can Identify Career Opportunities That Match Their Long-Term Goals
-Continue reading on Medium »</blockquote>
-
-<h3>5. Calculating Cake Servings with JavaScript: An Engineering Approach - <a href="https://medium.com/@iskandar.elakbar99/calculating-cake-servings-with-javascript-an-engineering-approach-c4d4a872ed22?source=rss------programming-5" target="_blank" rel="noopener noreferrer">link</a></h3>
-
-✍️ **posted by `KandZ- Tuts`**
-
-<blockquote>When scaling for an event, baking isn’t just an art; it’s geometry. Determining exactly how many slices a multi-tiered cake will provide…
-Continue reading on Medium »</blockquote>
-
-<h3>6. Six Signs Your WordPress Site Needs Custom Development - <a href="https://pub.aeosoup.com/six-signs-your-wordpress-site-needs-custom-development-c9d43cb95d79?source=rss------programming-5" target="_blank" rel="noopener noreferrer">link</a></h3>
-
-✍️ **posted by `Anna Parker | Business & Tech Analyst`**
-
-<blockquote>When plugins and themes stop saving time, targeted changes may cost less than a rebuild
-Continue reading on AEO Soup »</blockquote>
-
-<h3>7. 7 .NET Libraries I Would Install in Every New Enterprise Project - <a href="https://medium.com/@mohsho10/7-net-libraries-i-would-install-in-every-new-enterprise-project-27ae23012819?source=rss------programming-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>2. Your AI Agent Works Until Something Fails. Here’s How to Build Agents That Recover - <a href="https://medium.com/@mohsho10/your-ai-agent-works-until-something-fails-heres-how-to-build-agents-that-recover-41da56b8d150?source=rss------programming-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
 ✍️ **posted by `Mohammad Shoeb`**
 
-<blockquote>A new .NET enterprise project is not just about creating APIs, connecting SQL Server, and implementing business logic.
+<blockquote>Building an AI agent that works in a demo is relatively easy. Building one that survives API failures, model timeouts, invalid tool…
 Continue reading on Medium »</blockquote>
 
-<h3>8. Tutorial Hell vs. Actual Building: How to Stop Watching and Start Creating - <a href="https://medium.com/@bagiamaryam8/tutorial-hell-vs-actual-building-how-to-stop-watching-and-start-creating-565d500d9a42?source=rss------programming-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>3. This BUY/SELL Indicator Comes with Stop-Loss and 3 Profit Targets — Worth Trying? - <a href="https://medium.com/@richu_1996/this-buy-sell-indicator-comes-with-stop-loss-and-3-profit-targets-worth-trying-d2e90f08198a?source=rss------programming-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
-✍️ **posted by `Maryam Bagia`**
+✍️ **posted by `Finwrites By Richu`**
 
-<blockquote>Many computer science students know this feeling: you finish one tutorial, feel motivated, open another tutorial, finish that too, and…
+<blockquote>Finding a good entry is one thing. Knowing when a market is losing momentum or preparing for a possible reversal is another challenge…
 Continue reading on Medium »</blockquote>
 
-<h3>9. Here is a publication-ready Medium article, written as a generic PostgreSQL engineering tutorial. - <a href="https://medium.com/@mukeshkapoor_23807/here-is-a-publication-ready-medium-article-written-as-a-generic-postgresql-engineering-tutorial-0462d382e7c3?source=rss------programming-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>4. How to Use llms.txt to Give an AI Agent the Official Markdown Version of a Docs Page - <a href="https://medium.com/bongquisitive-tech/how-to-use-llms-txt-to-give-an-ai-agent-the-official-markdown-version-of-a-docs-page-d52836d8b551?source=rss------programming-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
-✍️ **posted by `Mukeshkapoor`**
+✍️ **posted by `AnyCrawler`**
 
-<blockquote># Building a Centralized Database Audit Framework in PostgreSQL Without pgAudit
+<blockquote>Docs sites publish llms.txt indexes that link to official .md pages, which keep fenced code an HTML-to-Markdown conversion can flatten.
+Continue reading on Bongquisitive Tech »</blockquote>
+
+<h3>5. Understanding vLLM’s Memory Efficiency and Multi-GPU Scalability - <a href="https://usamakhaninsights.medium.com/understanding-vllms-memory-efficiency-and-multi-gpu-scalability-fb7346a6a9b3?source=rss------programming-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+
+✍️ **posted by `Muhammad Usama Khan`**
+
+<blockquote>I’ve spent considerable time exploring vLLM’s architecture, and one thing stands out: its focus on memory efficiency.
 Continue reading on Medium »</blockquote>
 
-<h3>10. Docling Studio 0.7.4: correct what Docling extracted - <a href="https://lab.scub.net/docling-studio-0-7-4-correct-what-docling-extracted-fa9f7136e24d?source=rss------programming-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>6. What Is Reverse Engineering? 7 Key Concepts You Should Know - <a href="https://medium.com/@synfinitydynamics/what-is-reverse-engineering-7-key-concepts-you-should-know-11a86fe06a02?source=rss------programming-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
-✍️ **posted by `Pier-Jean Malandrino`**
+✍️ **posted by `Synfinity Dynamics`**
 
-<blockquote>Docling turns a PDF into a structured document: titles, headings, paragraphs, tables and pictures, each with its box on the page. Docling…
-Continue reading on Scub-Lab »</blockquote>
+<blockquote>Explore How Technology Works Inside.
+Continue reading on Medium »</blockquote>
+
+<h3>7. Merge Conflicts Are Just Arguments Nobody Had Out Loud - <a href="https://medium.com/@mazhrilnurmaulidan/merge-conflicts-are-just-arguments-nobody-had-out-loud-9acc5a258797?source=rss------programming-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+
+✍️ **posted by `Lirhza`**
+
+<blockquote>Git can handle almost anything, except two people who never talked.
+Continue reading on Medium »</blockquote>
+
+<h3>8. Migrating a Gemini App to Gemini 4 Argon Through an API Gateway - <a href="https://medium.com/@bom.parkva/migrating-a-gemini-app-to-gemini-4-argon-through-an-api-gateway-6719afbdd3e7?source=rss------programming-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+
+✍️ **posted by `Bom Parkyy`**
+
+<blockquote>Same generateContent format, three configuration changes — and a few checks before production.
+Continue reading on Medium »</blockquote>
+
+<h3>9. Your Spring Boot App Is Slow to Start. Here’s How to Find Where the Time Goes - <a href="https://medium.com/@niteshthakur498/your-spring-boot-app-is-slow-to-start-heres-how-to-find-where-the-time-goes-65ae1e629e0e?source=rss------programming-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+
+✍️ **posted by `Nitesh Thakur`**
+
+<blockquote>Measure startup bean by bean with the startup endpoint and JFR, fix the usual causes, then use Java 25’s AOT cache for the part you can’t…
+Continue reading on Medium »</blockquote>
 
 <br/>
 <h1><a href=https://medium.com/tag/technology/recommended target="_blank" rel="noopener noreferrer">Technology</a></h1>
-<h3>1. THE LIVING SPINE: The 100 Index Cards & Glossary is officially LIVE worldwide on Amazon today —… - <a href="https://medium.com/@thepollhardyos/the-living-spine-the-100-index-cards-glossary-is-officially-live-worldwide-on-amazon-today-e45e47f26e93?source=rss------technology-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>1. Nano Banana 3 Is Changing AI Image Generation Forever. Here’s Why - <a href="https://medium.com/techieahead/nano-banana-3-is-changing-ai-image-generation-forever-heres-why-072738a07e3d?source=rss------technology-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
-✍️ **posted by `Poll Hardy`**
+✍️ **posted by `Aditi Saxena`**
 
-<blockquote>504 pages. 58,794 words. 100 chronological Forensic Index Cards, 43 un-redacted Genesis dialogues, 123 Master Glossary entries, and 16…
+<blockquote>Discover how Google’s Nano Banana 3 is transforming AI-powered image creation with smarter editing, editable layers, stunning visuals, and…
+Continue reading on TechieAhead »</blockquote>
+
+<h3>2. Building a Sustainable Web3 Ecosystem: Community, Transparency and Long-Term Growth. - <a href="https://medium.com/@Miralem373/building-a-sustainable-web3-ecosystem-community-transparency-and-long-term-growth-2568e8b4e38d?source=rss------technology-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+
+✍️ **posted by `Miraa`**
+
+<blockquote>The cryptocurrency market moves quickly. New tokens appear every day, communities form around emerging ideas, and projects compete for…
 Continue reading on Medium »</blockquote>
 
-<h3>2. Why Your Clients Keep Emailing “Any Update?” and the Fix - <a href="https://teamtrackin-official.medium.com/why-your-clients-keep-emailing-any-update-and-the-fix-6f1a7cdfa0b2?source=rss------technology-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>3. How to Upgrade Your Brain Using Artificial Intelligence Architecture - <a href="https://medium.com/@sourav_tiwari/how-to-upgrade-your-brain-using-artificial-intelligence-architecture-e6e418f66738?source=rss------technology-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
-✍️ **posted by `TeamTrackin`**
+✍️ **posted by `Sourav Tiwari`**
 
-<blockquote>It is Thursday afternoon. You are deep in a client’s project when an email arrives: “Hi, any update?” You stop, switch context, write a…
+<blockquote>We spend a lot of time worrying that artificial intelligence is going to replace us. Yet we rarely stop to ask what AI architecture can…
 Continue reading on Medium »</blockquote>
 
-<h3>3. Here is a publication-ready Medium article, written as a generic PostgreSQL engineering tutorial. - <a href="https://medium.com/@mukeshkapoor_23807/here-is-a-publication-ready-medium-article-written-as-a-generic-postgresql-engineering-tutorial-0462d382e7c3?source=rss------technology-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>4. The only AI skill a small business needs: say the job clearly - <a href="https://medium.com/@wernerotto/the-only-ai-skill-a-small-business-needs-say-the-job-clearly-cbcfa0d0eb9a?source=rss------technology-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
-✍️ **posted by `Mukeshkapoor`**
+✍️ **posted by `Lutenant`**
 
-<blockquote># Building a Centralized Database Audit Framework in PostgreSQL Without pgAudit
+<blockquote>You do not need to understand neural networks. You need to describe a job so that a machine can do it.
 Continue reading on Medium »</blockquote>
 
-<h3>4. Docling Studio 0.7.4: correct what Docling extracted - <a href="https://lab.scub.net/docling-studio-0-7-4-correct-what-docling-extracted-fa9f7136e24d?source=rss------technology-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>5. Using AI to Screen Job Applicants Should Be Banned - <a href="https://nimra-maqsood.medium.com/using-ai-to-screen-job-applicants-should-be-banned-2a0dc5140909?source=rss------technology-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
-✍️ **posted by `Pier-Jean Malandrino`**
+✍️ **posted by `Nimra Maqsood`**
 
-<blockquote>Docling turns a PDF into a structured document: titles, headings, paragraphs, tables and pictures, each with its box on the page. Docling…
-Continue reading on Scub-Lab »</blockquote>
-
-<h3>5. Build Your First AI Agent From Scratch, No Framework Needed - <a href="https://medium.com/the-generalist-specialist/build-your-first-ai-agent-from-scratch-no-framework-needed-8900fa86b50c?source=rss------technology-5" target="_blank" rel="noopener noreferrer">link</a></h3>
-
-✍️ **posted by `Amit Kulkarni`**
-
-<blockquote>Learn the setup, the agent loop, and the planning habit that makes agents more reliable
-Continue reading on Systems & Synergy »</blockquote>
-
-<h3>6. What Happens After the Daily Limit? How I Finally Picked the Best Unlimited Data eSIM for Travel - <a href="https://medium.com/@esim-news/what-happens-after-the-daily-limit-how-i-finally-picked-the-best-unlimited-data-esim-for-travel-8d736c181ef5?source=rss------technology-5" target="_blank" rel="noopener noreferrer">link</a></h3>
-
-✍️ **posted by `Esim News`**
-
-<blockquote>A traveler’s look at the speed unlimited eSIMs drop to once the daily allowance runs out, comparing Landly, Airalo, Nomad and Holafly on…
+<blockquote>Your CV can be rejected at 2 a.m. by a system you’ll never see, for a reason no one can explain, and no human will ever read it.
 Continue reading on Medium »</blockquote>
 
-<h3>7. Computer Science Engineering Admission in Bangalore: Start Building Your Future in Technology - <a href="https://medium.com/@snpsuniversity/computer-science-engineering-admission-in-bangalore-start-building-your-future-in-technology-03095da46465?source=rss------technology-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>6. 2027 Mass Layoffs Outlook: Is There Anyone Left To Fire? - <a href="https://ehandbook.com/2027-mass-layoffs-outlook-is-there-anyone-left-to-fire-e172c9e3e428?source=rss------technology-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
-✍️ **posted by `sapthagirinpsuniversity`**
+✍️ **posted by `Joe Procopio`**
 
-<blockquote>Have you ever imagined developing your own software, creating intelligent applications, or building technology that solves real-world…
+<blockquote>After 5 straight years of job-loss carnage, will 2027 look any different?
+Continue reading on Entrepreneurship Handbook »</blockquote>
+
+<h3>7. What Our Free Technical Analysis Looks Like: An Example Report, Page by Page - <a href="https://medium.com/@lyncis.games/what-our-free-technical-analysis-looks-like-an-example-report-page-by-page-8633aee4413b?source=rss------technology-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+
+✍️ **posted by `LYNCIS GAMES`**
+
+<blockquote>What studios get from the free LYNCIS GAMES technical analysis, shown on an anonymized example: a project snapshot, rated risks, a plan in…
 Continue reading on Medium »</blockquote>
 
-<h3>8. Daylight’s $80M Bet (Nov 2026): AI Agents Are Now Running Your Security Operations — What It Costs… - <a href="https://medium.com/@techverdict/daylights-80m-bet-nov-2026-ai-agents-are-now-running-your-security-operations-what-it-costs-b7060fcdfa44?source=rss------technology-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>8. Why Have 55% of Travelers Never Planned a Trip With AI? (Stat of the Month, July 2026) - <a href="https://medium.com/navoy/why-have-55-of-travelers-never-planned-a-trip-with-ai-stat-of-the-month-july-2026-e9e7e81c82a9?source=rss------technology-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
-✍️ **posted by `Muhammad Israr`**
+✍️ **posted by `Ranym from Navoy`**
 
-<blockquote>Disclosure: This article was created with AI assistance — AI tools helped with research, drafting, and fact-checking. Affiliate disclosure…
+<blockquote>This guide was first published on navoy.io, where we keep the latest, updated version. It was drafted with the help of an AI writing tool…
+Continue reading on Navoy »</blockquote>
+
+<h3>9. Anduril: the defense startup that decided the factory is the product - <a href="https://gamalkotobna.medium.com/anduril-the-defense-startup-that-decided-the-factory-is-the-product-6727e08619e2?source=rss------technology-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+
+✍️ **posted by `Mohammad Gamal`**
+
+<blockquote>A tender offer near $90 billion, a fighter drone in serial production and a submarine shipyard in Baltimore. The bet underneath is that…
 Continue reading on Medium »</blockquote>
 
 <br/>
 <h1><a href=https://medium.com/tag/soft-skills/recommended target="_blank" rel="noopener noreferrer">Communication</a></h1>
-<h3>1. You Do Not Need 10,000 Hours to Get Better With People - <a href="https://medium.com/@ndupulucky/you-do-not-need-10-000-hours-to-get-better-with-people-05a6b60c7cda?source=rss------soft_skills-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>1. What Do Tongue Fu! and The Force For Good Project Have in Common? My New TEDx Talk! - <a href="https://medium.com/@samhornintrigue/what-do-tongue-fu-and-the-force-for-good-project-have-in-common-my-new-tedx-talk-5e7122423ce4?source=rss------soft_skills-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+
+✍️ **posted by `Sam Horn CEO Intrigue Agency, 10x author, speaker`**
+
+<blockquote>What a joy it was delivering a new TEDx talk last week that combined two of my favorite topics in an innovative, actionable way.
+Continue reading on Medium »</blockquote>
+
+<h3>2. You Do Not Need 10,000 Hours to Get Better With People - <a href="https://medium.com/@ndupulucky/you-do-not-need-10-000-hours-to-get-better-with-people-05a6b60c7cda?source=rss------soft_skills-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
 ✍️ **posted by `Lucky Ndupu`**
 
 <blockquote>Nine practical steps for building a soft skill, from spotting what you lack to rewarding yourself when it sticks
 Continue reading on Medium »</blockquote>
 
-<h3>2. What an AI Leadership Coach Gets Wrong Is What Most of Us Get Wrong - <a href="https://medium.com/@melanie-ho/what-an-ai-leadership-coach-gets-wrong-is-what-most-of-us-get-wrong-f778a194db07?source=rss------soft_skills-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>3. What an AI Leadership Coach Gets Wrong Is What Most of Us Get Wrong - <a href="https://medium.com/@melanie-ho/what-an-ai-leadership-coach-gets-wrong-is-what-most-of-us-get-wrong-f778a194db07?source=rss------soft_skills-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
 ✍️ **posted by `Melanie Ho`**
 
 <blockquote>What a conversation with “Robot Pat” showed me about four common leadership pitfalls and the capacity underneath “soft skills”
 Continue reading on Medium »</blockquote>
 
-<h3>3. Peran Soft Skill dalam Meningkatkan Daya Saing Karyawan di Era Digital - <a href="https://medium.com/@aldiarsydd/peran-soft-skill-dalam-meningkatkan-daya-saing-karyawan-di-era-digital-d3c38466ff55?source=rss------soft_skills-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>4. Peran Soft Skill dalam Meningkatkan Daya Saing Karyawan di Era Digital - <a href="https://medium.com/@aldiarsydd/peran-soft-skill-dalam-meningkatkan-daya-saing-karyawan-di-era-digital-d3c38466ff55?source=rss------soft_skills-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
 ✍️ **posted by `Aldi Arsyad`**
 
 <blockquote>Perkembangan teknologi membuat cara kerja di perusahaan semakin berubah. Saat ini, banyak perusahaan menggunakan aplikasi digital dan…
 Continue reading on Medium »</blockquote>
 
-<h3>4. How Does Spoken English Help You Speak Up at Work? - <a href="https://medium.com/@fastinfoclass04/how-does-spoken-english-help-you-speak-up-at-work-861c41f81b36?source=rss------soft_skills-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>5. How Does Spoken English Help You Speak Up at Work? - <a href="https://medium.com/@fastinfoclass04/how-does-spoken-english-help-you-speak-up-at-work-861c41f81b36?source=rss------soft_skills-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
 ✍️ **posted by `fastinfoclass04`**
 
 <blockquote>Spoken English enables clear expression in meetings, presentations, speeches, and everyday conversations with coworkers. FastInfo Class…
 Continue reading on Medium »</blockquote>
 
-<h3>5. The Designer Who Cannot Explain the Work Will Lose the Job - <a href="https://medium.com/@ndupulucky/the-designer-who-cannot-explain-the-work-will-lose-the-job-ab92a3630958?source=rss------soft_skills-5" target="_blank" rel="noopener noreferrer">link</a></h3>
-
-✍️ **posted by `Lucky Ndupu`**
-
-<blockquote>Communication and empathy are not “nice to haves.” They are how deals close and clients feel seen
-Continue reading on Medium »</blockquote>
-
 <br/>
 <h1><a href=https://medium.com/tag/backend/recommended target="_blank" rel="noopener noreferrer">Backend</a></h1>
-<h3>1. A CDN-Style Cache for Service-to-Service Calls: Pingap at Groww - <a href="https://tech.groww.in/a-cdn-style-cache-for-service-to-service-calls-pingap-at-groww-f0d451c1310f?source=rss------backend-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>1. Open Sourcing Debezium Postgres JMX Plugin for MSK Connect - <a href="https://medium.com/preply-engineering/open-sourcing-debezium-postgres-jmx-plugin-for-msk-connect-fdcd938e8b58?source=rss------backend-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+
+✍️ **posted by `Yurii Rochniak`**
+
+<blockquote>We use open source every day at Preply, from the smallest libraries to big projects such as Postgres, Kafka, or Kubernetes. That’s why we…
+Continue reading on Preply Engineering Blog »</blockquote>
+
+<h3>2. Production-ready backend checklist: what a backend needs beyond CRUD - <a href="https://akshanshgusain.medium.com/production-ready-backend-checklist-what-a-backend-needs-beyond-crud-fb6673e24dde?source=rss------backend-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+
+✍️ **posted by `Akshansh Gusain`**
+
+<blockquote>By Akshansh Gusain, Co-founder and CTO, Mayson
+Continue reading on Medium »</blockquote>
+
+<h3>3. The choices that decide whether your API is pleasant or painful to live with two years from now. - <a href="https://srinivas-mahakud.medium.com/the-choices-that-decide-whether-your-api-is-pleasant-or-painful-to-live-with-two-years-from-now-86e3afe33169?source=rss------backend-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+
+✍️ **posted by `Srinivas Mahakud`**
+
+<blockquote>An API is the one part of your system you can’t refactor on your own. Once clients depend on it, every mistake becomes a compatibility…
+Continue reading on Medium »</blockquote>
+
+<h3>4. Why a Naive Trie Fails at Autocomplete, and the Design That Serves 30M Users - <a href="https://medium.com/@jashambaliya1/why-a-naive-trie-fails-at-autocomplete-and-the-design-that-serves-30m-users-ea25016bc245?source=rss------backend-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+
+✍️ **posted by `Jash Ambaliya`**
+
+<blockquote>A system design interview walkthrough: tries with cached top results, snapshot index builds, edge caching, sharding and trending queries.
+Continue reading on Medium »</blockquote>
+
+<h3>5. A CDN-Style Cache for Service-to-Service Calls: Pingap at Groww - <a href="https://tech.groww.in/a-cdn-style-cache-for-service-to-service-calls-pingap-at-groww-f0d451c1310f?source=rss------backend-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
 ✍️ **posted by `Groww Engineering Team`**
 
 <blockquote>How Groww uses Pingap to accelerate service-to-service calls, reduce latency and improve availability on its critical order-processing path.
 Continue reading on The Groww Engineering Blog »</blockquote>
 
-<h3>2. How to Make Your Spring Boot App Ready for 10x Traffic - <a href="https://naveen-metta.medium.com/how-to-make-your-spring-boot-app-ready-for-10x-traffic-c55c9853c75f?source=rss------backend-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>6. How to Make Your Spring Boot App Ready for 10x Traffic - <a href="https://naveen-metta.medium.com/how-to-make-your-spring-boot-app-ready-for-10x-traffic-c55c9853c75f?source=rss------backend-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
 ✍️ **posted by `Naveen Metta`**
 
 <blockquote>Scaling isn't about adding pods, it's about finding the thing that breaks first and fixing it before your users do.
 Continue reading on Medium »</blockquote>
 
-<h3>3. Postgres BRIN vs B-tree: A 6856x Smaller Index on Time-Ordered Rows - <a href="https://martin128.medium.com/postgres-brin-vs-b-tree-a-6856x-smaller-index-on-time-ordered-rows-8c709cb184c2?source=rss------backend-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>7. Postgres BRIN vs B-tree: A 6856x Smaller Index on Time-Ordered Rows - <a href="https://martin128.medium.com/postgres-brin-vs-b-tree-a-6856x-smaller-index-on-time-ordered-rows-8c709cb184c2?source=rss------backend-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
 ✍️ **posted by `Martin`**
 
 <blockquote>On 10 million append-only rows a BRIN index came out at 32 kB where the B-tree was 214 MB, but the B-tree still won the narrow lookups…
 Continue reading on Medium »</blockquote>
 
-<h3>4. How Chat Apps Keep Messages in Order Across Your Phone and Laptop - <a href="https://medium.com/swe-insights/how-chat-apps-keep-messages-in-order-across-your-phone-and-laptop-aa882b3e64e8?source=rss------backend-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>8. How Chat Apps Keep Messages in Order Across Your Phone and Laptop - <a href="https://medium.com/swe-insights/how-chat-apps-keep-messages-in-order-across-your-phone-and-laptop-aa882b3e64e8?source=rss------backend-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
 ✍️ **posted by `Jash Ambaliya`**
 
 <blockquote>WebSockets vs polling, idempotent sends, per-conversation ordering, cursor sync and group fan-out for a chat app serving 50M daily users.
 Continue reading on SWE — Insights »</blockquote>
 
-<h3>5. El cliente que se quedó en la versión 1: versionado de API nativo con Spring Boot 4 - <a href="https://medium.com/@alberto.haboba/el-cliente-que-se-qued%C3%B3-en-la-versi%C3%B3n-1-versionado-de-api-nativo-con-spring-boot-4-cefdb72a860d?source=rss------backend-5" target="_blank" rel="noopener noreferrer">link</a></h3>
-
-✍️ **posted by `Alberto Haboba`**
-
-<blockquote>Tu endpoint devuelve el nombre completo en un solo campo.
-Continue reading on Medium »</blockquote>
-
-<h3>6. Postgres Upsert: MERGE vs ON CONFLICT and When Each Wins - <a href="https://martin128.medium.com/postgres-upsert-merge-vs-on-conflict-and-when-each-wins-9f3bc49b6b01?source=rss------backend-5" target="_blank" rel="noopener noreferrer">link</a></h3>
-
-✍️ **posted by `Martin`**
-
-<blockquote>MERGE is the newer SQL-standard command, so it looks like the modern upsert. But it is not the drop-in concurrency-safe one people assume…
-Continue reading on Medium »</blockquote>
-
-<h3>7. 10 Questions I Ask Before Approving Any New Microservice - <a href="https://naveen-metta.medium.com/10-questions-i-ask-before-approving-any-new-microservice-f72785b6ae04?source=rss------backend-5" target="_blank" rel="noopener noreferrer">link</a></h3>
-
-✍️ **posted by `Naveen Metta`**
-
-<blockquote>Most new services fail the review long before anyone writes a line of code, and that's a good thing.
-Continue reading on Medium »</blockquote>
-
-<h3>8. 1 of 3 Streams Cleaned Up: Node.js .pipe() vs pipeline() - <a href="https://martin128.medium.com/1-of-3-streams-cleaned-up-node-js-pipe-vs-pipeline-88a783bdf806?source=rss------backend-5" target="_blank" rel="noopener noreferrer">link</a></h3>
-
-✍️ **posted by `Martin`**
-
-<blockquote>The one-liner everyone uses to connect streams leaks the source on error. stream.pipeline() destroys every stream and hands you the error…
-Continue reading on Medium »</blockquote>
-
 <br/>
 <h1><a href=https://medium.com/tag/networking/recommended target="_blank" rel="noopener noreferrer">Networking</a></h1>
-<h3>1. The Shift from DSP to LPO: How AI Networks Are Changing Optical Modules - <a href="https://medium.com/@aicplight888/the-shift-from-dsp-to-lpo-how-ai-networks-are-changing-optical-modules-5da06a21f8b9?source=rss------networking-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>1. The Most Valuable Thing You Can Build Might Not Be a Business - <a href="https://medium.com/@chent.thambiah/the-most-valuable-thing-you-can-build-might-not-be-a-business-4a83fc9558fc?source=rss------networking-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
-✍️ **posted by `AICPLIGHT`**
+✍️ **posted by `Chent Thambiah`**
 
-<blockquote>As AI infrastructure continues to scale, the demand for high-speed optical connectivity is growing rapidly. Data centers are moving toward…
+<blockquote>The compounding value of developing people, relationships, capabilities and opportunities.
 Continue reading on Medium »</blockquote>
 
-<h3>2. Pemasangan Server Tertunda gara-gara Mur Sekecil Ujung Jari - <a href="https://medium.com/@davidfernando040406/pemasangan-server-tertunda-gara-gara-mur-sekecil-ujung-jari-d31b02d5f42f?source=rss------networking-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>2. Planning a Private AI Workstation: When a Single Machine Is Not Enough - <a href="https://cavedu.medium.com/planning-a-private-ai-workstation-when-a-single-machine-is-not-enough-de6b37718645?source=rss------networking-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
-✍️ **posted by `Davidfernando`**
+✍️ **posted by `CAVEDU Education`**
 
-<blockquote>Server sudah keluar dari dus. Dua orang sudah siap mengangkat. Lalu sekrup pertama berputar di lubang kosong, tidak menggigit apa pun.
+<blockquote>Running a large language model offline is only one part of planning a private AI workstation. Long context, multiple agents, and several…
 Continue reading on Medium »</blockquote>
 
-<h3>3. # The CIA Triad Explained: The Three Ideas Behind All of Cybersecurity - <a href="https://medium.com/@sm3255147/the-cia-triad-explained-the-three-ideas-behind-all-of-cybersecurity-95c0b14ec939?source=rss------networking-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>3. Designing reliable failover for an in-line DPI engine built on DPDK - <a href="https://medium.com/csit-tech-blog/designing-reliable-failover-for-an-in-line-dpi-engine-built-on-dpdk-ceed3b6c68e5?source=rss------networking-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
-✍️ **posted by `Sakib Al Mahmud`**
+✍️ **posted by `Pngqunjia`**
 
-<blockquote>*A beginner-friendly guide to Confidentiality, Integrity and Availability, based on what I learned in TryHackMe’s CIA Triad room.*
+<blockquote>Authors: Pngqunjia, ong dy
+Continue reading on CSIT tech blog »</blockquote>
+
+<h3>4. Structured Cabling Dubai: Planning an Office Fit-Out Without Rework - <a href="https://medium.com/@dm_50132/structured-cabling-dubai-planning-an-office-fit-out-without-rework-051dc5db9e34?source=rss------networking-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+
+✍️ **posted by `Vega Digital`**
+
+<blockquote>Decisions made in the first weeks of a fit-out decide whether the next office move costs a weekend or a rewire.
 Continue reading on Medium »</blockquote>
 
-<h3>4. Standing Alone With a Plate of Snacks: What I have Learned About Conferences, Connections, and… - <a href="https://medium.com/@preranak1/standing-alone-with-a-plate-of-snacks-what-i-have-learned-about-conferences-connections-and-257bf6d1e655?source=rss------networking-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>5. Bikin Cloud Sendiri (Part 3): Jaringan dan Serah Terima Server ke Pengguna - <a href="https://medium.com/@briliantysekarm/bikin-cloud-sendiri-part-3-jaringan-dan-serah-terima-server-ke-pengguna-98777daa6897?source=rss------networking-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
-✍️ **posted by `Prerana Khatiwada`**
+✍️ **posted by `Brilianty Sekar Mustika`**
 
-<blockquote>A PhD candidate’s honest notes on showing up, saying hello, and surviving the in-between moments
+<blockquote>Cloud Computing · IaaS
 Continue reading on Medium »</blockquote>
 
-<h3>5. Sizing a Campus Access Layer: PoE Budgets, Multi-Gig Uplinks and Controller Limits - <a href="https://medium.com/@kazemmortazavi/sizing-a-campus-access-layer-poe-budgets-multi-gig-uplinks-and-controller-limits-d397d56b94cd?source=rss------networking-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>6. Linux Network Troubleshooting: 15 Essential Commands Every Linux Administrator Should Know - <a href="https://medium.com/@harristarstech/linux-network-troubleshooting-15-essential-commands-every-linux-administrator-should-know-75d8993229df?source=rss------networking-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
-✍️ **posted by `Kazem Mortazavi`**
+✍️ **posted by `Harristar Tech`**
 
-<blockquote>Switches and access points are usually ordered by count: four 48-port switches, twelve APs.
+<blockquote>Learn how to diagnose DNS failures, connectivity problems, packet loss, port issues, and slow network performance using practical Linux…
+Continue reading on Medium »</blockquote>
+
+<h3>7. Same Hostname, Four Different Answers: Why DNS Lookups Disagree - <a href="https://medium.com/@khannadeen659/same-hostname-four-different-answers-why-dns-lookups-disagree-0c29e54a5e87?source=rss------networking-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+
+✍️ **posted by `Nadeem Khan`**
+
+<blockquote>On 3 December I asked Google’s public resolver for the address of www.stovestoreonline.com.
+Continue reading on Medium »</blockquote>
+
+<h3>8. CCA-AppDS-Gateway Exam: A Gap Check for Network Engineers - <a href="https://medium.com/@daisyscottp/cca-appds-gateway-exam-a-gap-check-for-network-engineers-7b78b9236f02?source=rss------networking-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+
+✍️ **posted by `Daisy Scott`**
+
+<blockquote>If you already work as a network engineer, you know a good part of the CCA-AppDS-Gateway exam before you open a book: IP addressing…
 Continue reading on Medium »</blockquote>
 
 <br/>
 <h1><a href=https://medium.com/tag/cloud/recommended target="_blank" rel="noopener noreferrer">Cloud</a></h1>
-<h3>1. How to Stay Updated with the Latest Cloud and DevOps News in One Place - <a href="https://medium.com/@salahsaid1/how-to-stay-updated-with-the-latest-cloud-and-devops-news-in-one-place-5a03ddb59af1?source=rss------cloud-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>1. Brace for Cloud Price Hikes: How to Cut Your Cloud Bill in 2027 - <a href="https://medium.com/@ttechsolutionslabisb/brace-for-cloud-price-hikes-how-to-cut-your-cloud-bill-in-2027-155004b4ebe2?source=rss------cloud-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+
+✍️ **posted by `T-tech Solutions Lab`**
+
+<blockquote>By T-Tech Solutions Lab · Cloud & Infrastructure
+Continue reading on Medium »</blockquote>
+
+<h3>2. Your Own AWS Sandbox: Run AWS Emulator on Your Laptop for Free - <a href="https://medium.com/cloud-wizards/your-own-aws-sandbox-run-aws-emulator-on-your-laptop-for-free-6494ff31ac46?source=rss------cloud-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+
+✍️ **posted by `Manoj Saini`**
+
+<blockquote>A practical, safety-first guide to AWS Emulator: what it is, how it works, and how to use it from the CLI and Python without ever touching…
+Continue reading on Cloud Wizards »</blockquote>
+
+<h3>3. Cloud Migration Services: Plan, Secure & Run Your Move - <a href="https://medium.com/@digital_9513/cloud-migration-services-plan-secure-run-your-move-ea2e895fb02e?source=rss------cloud-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+
+✍️ **posted by `MoreYeahs`**
+
+<blockquote>A practical guide to cloud migration services: approaches, phases, AWS and Azure paths, security, DevOps, Kubernetes and disaster recovery.
+Continue reading on Medium »</blockquote>
+
+<h3>4. Microsoft Hosts Israel’s Apartheid App — No Azure for Apartheid Campaign Statement - <a href="https://medium.com/@noazureforapartheid/microsoft-hosts-israels-apartheid-app-no-azure-for-apartheid-campaign-statement-6d58c5b6aed9?source=rss------cloud-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+
+✍️ **posted by `No Azure For Apartheid`**
+
+<blockquote>New filing & evidence cement Microsoft’s and its executives’ active role in powering large-scale surveillance, apartheid, and genocide
+Continue reading on Medium »</blockquote>
+
+<h3>5. How Business Leaders Can Use Financial Performance Indicators to Guide Expansion - <a href="https://medium.com/@winscloudmatrix09/how-business-leaders-can-use-financial-performance-indicators-to-guide-expansion-42bd71af2012?source=rss------cloud-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+
+✍️ **posted by `Wins Cloud Matrix`**
+
+<blockquote>Business expansion can create valuable opportunities, but it also introduces financial risks that leaders need to evaluate carefully…
+Continue reading on Medium »</blockquote>
+
+<h3>6. How Cloud Modernization Is Helping Restaurant Technology Platforms Scale Faster - <a href="https://medium.com/@marcom.palt/how-cloud-modernization-is-helping-restaurant-technology-platforms-scale-faster-b01a1ecb405f?source=rss------cloud-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+
+✍️ **posted by `Marcom`**
+
+<blockquote>Restaurant technology companies are increasingly building digital platforms that support multiple restaurant brands, locations, and…
+Continue reading on Medium »</blockquote>
+
+<h3>7. AWS Control Tower Without the Landing Zone Baggage: A Practical Guide to the Controls Dedicated… - <a href="https://aws.plainenglish.io/aws-control-tower-without-the-landing-zone-baggage-a-practical-guide-to-the-controls-dedicated-e5ae81d725d1?source=rss------cloud-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+
+✍️ **posted by `Chanuka Dinuwan`**
+
+<blockquote>TL;DR — Since landing zone 4.0, you can use Control Tower’s 750+ managed controls on an existing AWS Organization without adopting the…
+Continue reading on AWS in Plain English »</blockquote>
+
+<h3>8. How to Stay Updated with the Latest Cloud and DevOps News in One Place - <a href="https://medium.com/@salahsaid1/how-to-stay-updated-with-the-latest-cloud-and-devops-news-in-one-place-5a03ddb59af1?source=rss------cloud-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
 ✍️ **posted by `Salah Said`**
 
 <blockquote>Since I started learning Cloud Computing and DevOps, I've always wanted to stay updated with the latest news, articles, and developments…
-Continue reading on Medium »</blockquote>
-
-<h3>2.  Open-Source Data Lakehouse vs. AWS vs. Azure: Which Architecture Is Better? - <a href="https://medium.com/@sazzad01794/open-source-data-lakehouse-vs-aws-vs-azure-which-architecture-is-better-0f37e62a1c68?source=rss------cloud-5" target="_blank" rel="noopener noreferrer">link</a></h3>
-
-✍️ **posted by `Sazzad Hossen`**
-
-<blockquote>I evaluated it honestly from myside…
-Our Stack: Open-Source Data Lakehouse
-Continue reading on Medium »</blockquote>
-
-<h3>3. How to Choose the Right Cloud Provider for Your Technology Stack - <a href="https://medium.com/@emediongjonah66/how-to-choose-the-right-cloud-provider-for-your-technology-stack-c5b9fa0ed364?source=rss------cloud-5" target="_blank" rel="noopener noreferrer">link</a></h3>
-
-✍️ **posted by `Emediong Jonah`**
-
-<blockquote>AWS vs Azure vs Google Cloud vs Cloudflare: What Should Developers Actually Choose?
-Continue reading on Medium »</blockquote>
-
-<h3>4. Unit Economics for Cloud and AI Workloads: Beyond Tagging - <a href="https://medium.com/@Relevancelab/unit-economics-for-cloud-and-ai-workloads-beyond-tagging-532aced45928?source=rss------cloud-5" target="_blank" rel="noopener noreferrer">link</a></h3>
-
-✍️ **posted by `RelevanceLab`**
-
-<blockquote>Most cloud teams have done the tagging work. Every resource has an owner, every owner has a cost center, and the monthly report shows who…
-Continue reading on Medium »</blockquote>
-
-<h3>5. AWS re:Invent 2026: The Dusk of IT Expertise as We Knew It - <a href="https://tinkerd.medium.com/aws-re-invent-2026-the-dusk-of-it-expertise-as-we-knew-it-eb313c2f5019?source=rss------cloud-5" target="_blank" rel="noopener noreferrer">link</a></h3>
-
-✍️ **posted by `Tomas Giba`**
-
-<blockquote>Are Tech Conferences Becoming Obsolete?
-Continue reading on Medium »</blockquote>
-
-<h3>6. Laravel Go in Practice: Building a Gemini-Backed API on Cloud Run - <a href="https://medium.com/google-cloud/laravel-go-in-practice-building-a-gemini-backed-api-on-cloud-run-302cce3f88b3?source=rss------cloud-5" target="_blank" rel="noopener noreferrer">link</a></h3>
-
-✍️ **posted by `Karl Weinmeister`**
-
-<blockquote>I have to admit that the shiny new framework is probably going to catch my eye. When the founder of Laravel, PHP’s most popular web…
-Continue reading on Google Cloud - Community »</blockquote>
-
-<h3>7. The 5-Minute Prompt Cache Trap Costing Coding Teams Extra Tokens - <a href="https://medium.com/@ArkProtocol1/the-5-minute-prompt-cache-trap-costing-coding-teams-extra-tokens-8d51f960424a?source=rss------cloud-5" target="_blank" rel="noopener noreferrer">link</a></h3>
-
-✍️ **posted by `Ark Protocol`**
-
-<blockquote>A cached prompt on Claude costs a tenth of the normal input price to read. Leave it idle for 5 minutes and 1 second, and you pay 1.25x to…
-Continue reading on Medium »</blockquote>
-
-<h3>8. How the LG Energy Solution Cyberattack Exposes the Fragility of Connected Factory Floors - <a href="https://sagar-majumdar.medium.com/how-the-lg-energy-solution-cyberattack-exposes-the-fragility-of-connected-factory-floors-b82a40279946?source=rss------cloud-5" target="_blank" rel="noopener noreferrer">link</a></h3>
-
-✍️ **posted by `Sagar Majumdar`**
-
-<blockquote>A cyberattack forced LG Energy Solution to halt all 15 global battery plants and suspend LG CNS cloud desktops, exposing how office…
 Continue reading on Medium »</blockquote>
 
 <br/>
 <h1><a href=https://medium.com/tag/security/recommended target="_blank" rel="noopener noreferrer">Security</a></h1>
-<h3>1. Onde o vazamento entre tenants se esconde / Where cross-tenant leaks hide - <a href="https://medium.com/@moreirachristopher100/onde-o-vazamento-entre-tenants-se-esconde-where-cross-tenant-leaks-hide-78c0cd25ad48?source=rss------security-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>1. Share a folder from a private bucket without giving anything else away - <a href="https://medium.com/@nubbo/share-a-folder-from-a-private-bucket-without-giving-anything-else-away-197311b6041b?source=rss------security-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
-✍️ **posted by `Christopher Moreira`**
+✍️ **posted by `Nubbo`**
 
-<blockquote>O filtro de loja no WHERE é só o começo. Os outros lugares que eu reviso num sistema com várias lojas / The store filter in the WHERE…
+<blockquote>How to send someone a folder from S3, R2 or Wasabi with a password, an end date and a download limit, in code or without it
 Continue reading on Medium »</blockquote>
 
-<h3>2. The Credential That Stopped An Attacker: What The CIA Breach, AWS Re:Invent, And Perplexity’s Own… - <a href="https://medium.com/@devfortress/the-credential-that-stopped-an-attacker-what-the-cia-breach-aws-re-invent-and-perplexitys-own-d0ddb041a5ed?source=rss------security-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>2. Why my Drupal installer template checks three things, not one - <a href="https://medium.com/@fouadbehtaher/why-my-drupal-installer-template-checks-three-things-not-one-4cc3c9f201c5?source=rss------security-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
-✍️ **posted by `Duncan Ndegwa`**
+✍️ **posted by `Fouad Taher`**
 
-<blockquote>Three parties with nothing to gain by agreeing with each other said the same thing this week, each from a completely different seat. US…
+<blockquote>I added a nuclei template for CVE-2026-136716 and it merged into projectdiscovery/nuclei-templates on Monday. I did not find the bug. I…
 Continue reading on Medium »</blockquote>
 
-<h3>3. Telling family about digital assets without handing them the keys - <a href="https://medium.com/@h3ir/telling-family-about-digital-assets-without-handing-them-the-keys-137062206824?source=rss------security-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>3. Helidon Messaging with OCI Streaming with Apache Kafka— Part 4 - <a href="https://medium.com/oracledevs/helidon-messaging-with-oci-streaming-with-apache-kafka-part-4-24e58308693b?source=rss------security-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
-✍️ **posted by `HEIR`**
+✍️ **posted by `Ali Mukadam`**
 
-<blockquote>You can tell family that digital assets exist without giving them spend authority. What to say and what to keep back.
+<blockquote>Connect the same Helidon chat app to OCI’s managed Kafka using SASL/SCRAM and mutual TLS.
+Continue reading on Oracle Developers »</blockquote>
+
+<h3>4. Kubernetes 1.36 ‘Haru’: What Actually Matters in This Release - <a href="https://medium.com/todea-engineering/kubernetes-1-36-haru-what-actually-matters-in-this-release-d648ff3ca1af?source=rss------security-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+
+✍️ **posted by `Ivan Porta`**
+
+<blockquote>A practitioner’s walkthrough of Kubernetes 1.36 grouped by the SIG that owns each change: auth, node, scheduling, storage, and DRA.
+Continue reading on Todea Engineering »</blockquote>
+
+<h3>5. The eMudhra CA Compromise: Why Patching Kubernetes Nodes Isn’t Enough - <a href="https://medium.com/todea-engineering/the-emudhra-ca-compromise-why-patching-kubernetes-nodes-isnt-enough-f026a9c7a55d?source=rss------security-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+
+✍️ **posted by `Ivan Porta`**
+
+<blockquote>How the eMudhra CA key compromise affects Kubernetes nodes, container images, application runtimes, and CA bundles, and where each layer…
+Continue reading on Todea Engineering »</blockquote>
+
+<h3>6. How to Stop Claude Code Reading Your .env File: Use a Deny Rule, Not a Polite Request - <a href="https://medium.com/@julianreed_60556/stop-claude-code-reading-env-file-2f57c27e00ab?source=rss------security-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+
+✍️ **posted by `Julianreed`**
+
+<blockquote>A note in CLAUDE.md shapes what Claude tries. A permission rule decides what it’s allowed to do. The five-minute setup, and where it…
 Continue reading on Medium »</blockquote>
 
-<h3>4. De un intento de robo a un supuesto secuestro: cómo un video puede desinformar sobre la seguridad… - <a href="https://medium.com/@ignasiapascuala/de-un-intento-de-robo-a-un-supuesto-secuestro-c%C3%B3mo-un-video-puede-desinformar-sobre-la-seguridad-d4e602c7018e?source=rss------security-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>7. Building a 190-Tool Remote MCP Server in Production: OAuth 2.1 & Security - <a href="https://medium.com/@admin_20862/building-a-190-tool-remote-mcp-server-in-production-oauth-2-1-security-cbedd6203198?source=rss------security-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
-✍️ **posted by `Valparaíso en Movimiento`**
+✍️ **posted by `Mike Taylor`**
 
-<blockquote>Un registro de una cámara de seguridad difundido en agosto de 2021 generó preocupación entre los habitantes de Playa Ancha, luego de que…
-Continue reading on Medium »</blockquote>
-
-<h3>5. Tripod, Flap, Swing or Full Height? A Plain-Language Guide to Choosing a Turnstile in India - <a href="https://medium.com/@kticctvcameras/tripod-flap-swing-or-full-height-a-plain-language-guide-to-choosing-a-turnstile-in-india-f8d8bdb820c5?source=rss------security-5" target="_blank" rel="noopener noreferrer">link</a></h3>
-
-✍️ **posted by `KTIndia | KT Automation Pvt Ltd`**
-
-<blockquote>How the four main pedestrian gates differ, what the spec sheet numbers mean, and what to check before you put one at your office, factory…
-Continue reading on Medium »</blockquote>
-
-<h3>6. 10 Simple AI Agent Security Bugs Are Surprisingly Simple to Find - <a href="https://medium.com/@arunkumarnehruks/10-simple-ai-agent-security-bugs-are-surprisingly-simple-to-find-68813a67f079?source=rss------security-5" target="_blank" rel="noopener noreferrer">link</a></h3>
-
-✍️ **posted by `Arunkumar Nehru KS`**
-
-<blockquote>“You Don’t Need to Be a Security Expert to Find These AI Agent Vulnerabilities”
+<blockquote>SurveyNinja is a multi-tenant survey SaaS written in Laravel 13 and PHP 8.5. We exposed the backend over Streamable HTTP at…
 Continue reading on Medium »</blockquote>
 
 <br/>
 <h1><a href=https://medium.com/tag/devops/recommended target="_blank" rel="noopener noreferrer">Devops</a></h1>
-<h3>1. Your Kernel’s Boot Options Are Hiding in Plain Sight - <a href="https://linuxteck.medium.com/your-kernels-boot-options-are-hiding-in-plain-sight-f82004d62707?source=rss------devops-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>1. Graylog’u 5 dakika kapattım. Loglar kaybolmadı, alarm geç kaldı. - <a href="https://mtbagatur.medium.com/graylogu-5-dakika-kapatt%C4%B1m-loglar-kaybolmad%C4%B1-alarm-ge%C3%A7-kald%C4%B1-3adadb3ef1ac?source=rss------devops-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
-✍️ **posted by `John Britto`**
+✍️ **posted by `Taha Bagatur`**
 
-<blockquote>Subtitle: Discover how /proc/cmdline reveals the parameters passed to your running Linux kernel, what quiet splash really does, and how…
+<blockquote>Kendi makinemde bir giriş sunucusu (Keycloak) çalıştırıyorum. Logları Fluent Bit ile Kafka’ya, oradan Graylog’a gidiyor. Graylog hatalı…
 Continue reading on Medium »</blockquote>
 
-<h3>2. Running iGaming Infrastructure Across Five Regulators - <a href="https://gartdevops.medium.com/running-igaming-infrastructure-across-five-regulators-1f39d22185a1?source=rss------devops-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>2. How I Deployed a Production-Grade React SPA with Nginx and Vite: SSL, Reverse Proxy, Load Balancing… - <a href="https://medium.com/@fareedahmad888/spa-deployment-nginx-vite-d2f53af47254?source=rss------devops-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
-✍️ **posted by `Fedir Kompaniiets`**
+✍️ **posted by `Fareed Ahmad`**
 
-<blockquote>One codebase, five rulebooks. How I structure a betting platform so a new license is a configuration change, not a fork, and what breaks…
+<blockquote>Environment-based builds, zero-downtime deploys, SPA routing fixes, HTTPS, reverse proxy, load balancing, and a maintenance mode that…
 Continue reading on Medium »</blockquote>
 
-<h3>3. Authentication and Compliance Hydration: An Architectural Review of High-Throughput Casino Nodes - <a href="https://medium.com/@bbbywlmid91/authentication-and-compliance-hydration-an-architectural-review-of-high-throughput-casino-nodes-63897593b92d?source=rss------devops-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>3. How to Build an AI Code Reviewer That Checks Your Design: 7 Steps - <a href="https://medium.com/@agenticguild/how-to-build-an-ai-code-reviewer-that-checks-your-design-7-steps-6c6a96d727bf?source=rss------devops-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
-✍️ **posted by `Chicken Road Casino`**
+✍️ **posted by `Agentic Guild`**
 
-<blockquote>Exploring login orchestration, deposit validation, and cryptographic resilience in modern gaming infrastructures.
+<blockquote>For example, compare two AI review comments on the same PR.
 Continue reading on Medium »</blockquote>
 
-<h3>4. Authentication and Compliance Hydration: An Architectural Review of High-Throughput Casino Nodes - <a href="https://medium.com/@chasfrxzq83/authentication-and-compliance-hydration-an-architectural-review-of-high-throughput-casino-nodes-3d7ba04ba700?source=rss------devops-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>4. “We’re Behind Cloudflare.” So Why Was Our Server Still Accepting Direct Requests? - <a href="https://medium.com/@kesen.somar.99/were-behind-cloudflare-so-why-was-our-server-still-accepting-direct-requests-bf3212dc747c?source=rss------devops-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
-✍️ **posted by `Chicken Road`**
+✍️ **posted by `Somar Kesen`**
 
-<blockquote>Exploring login orchestration, deposit validation, and cryptographic resilience in modern gaming infrastructures.
+<blockquote>We had Cloudflare in front of our site, and our firewall rules were doing their job. When a request matched a rule we’d set to block…
 Continue reading on Medium »</blockquote>
 
-<h3>5. Authentication and Compliance Hydration: An Architectural Review of High-Throughput Casino Nodes - <a href="https://medium.com/@vapuvoqipe460/authentication-and-compliance-hydration-an-architectural-review-of-high-throughput-casino-nodes-c393512b419f?source=rss------devops-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>5. AI-Driven Design and Delivery for Next-Generation Telco Channels: The Axonect Fabric Approach - <a href="https://medium.com/axonect-blog/ai-driven-design-and-delivery-for-next-generation-telco-channels-the-axonect-fabric-approach-5f0e274443c3?source=rss------devops-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
-✍️ **posted by `Chicken Road`**
+✍️ **posted by `Chamith Dulshan`**
 
-<blockquote>Exploring login orchestration, deposit validation, and cryptographic resilience in modern gaming infrastructures.
+<blockquote>Telecom operators are no longer judged only by coverage maps and data speeds. As 5G becomes widespread and connectivity becomes harder to…
+Continue reading on Axonect Blog »</blockquote>
+
+<h3>6. AWS Lambda + SQS in a VPC: Reach MongoDB Atlas and LLM APIs via NAT - <a href="https://medium.com/@aktyagihp/aws-lambda-sqs-in-a-vpc-reach-mongodb-atlas-and-llm-apis-via-nat-53f84d56438e?source=rss------devops-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+
+✍️ **posted by `Akash Tyagi`**
+
+<blockquote>How we replaced a cron job with an SQS-triggered Lambda that reaches MongoDB Atlas over VPC peering and LLM APIs through NAT.
 Continue reading on Medium »</blockquote>
 
-<h3>6. Authentication and Compliance Hydration: An Architectural Review of High-Throughput Casino Nodes - <a href="https://medium.com/@uyelaxereve266/authentication-and-compliance-hydration-an-architectural-review-of-high-throughput-casino-nodes-635541264790?source=rss------devops-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>7. Stop Copying Secrets by Hand: Syncing Secrets into AWS with Terraform - <a href="https://geek0ps.medium.com/stop-copying-secrets-by-hand-syncing-secrets-into-aws-with-terraform-10d93bb62840?source=rss------devops-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
-✍️ **posted by `Leon Casino`**
+✍️ **posted by `Julius Omoleye`**
 
-<blockquote>Exploring login orchestration, deposit validation, and cryptographic resilience in modern gaming infrastructures.
-Continue reading on Medium »</blockquote>
-
-<h3>7. The DevOps Tools I Still Expect You to Master. Here’s How I Test Each One - <a href="https://medium.com/@it-craftsman/the-devops-tools-i-still-expect-you-to-master-heres-how-i-test-each-one-8cdf273ae547?source=rss------devops-5" target="_blank" rel="noopener noreferrer">link</a></h3>
-
-✍️ **posted by `itcraftsman`**
-
-<blockquote>Kubernetes, Linux, Git, Terraform, CI/CD, containers, Helm, Ansible and observability, each with one small broken problem.
-Continue reading on Medium »</blockquote>
-
-<h3>8. Beyond Certifications: How Far Can $100 in Azure Student Credits Take a Software Engineer? - <a href="https://medium.com/@savisaluwadana/beyond-certifications-how-far-can-100-in-azure-student-credits-take-a-software-engineer-dee24439dae4?source=rss------devops-5" target="_blank" rel="noopener noreferrer">link</a></h3>
-
-✍️ **posted by `Savi Saluwadana`**
-
-<blockquote>Designing a cost-conscious cloud-native engineering laboratory with Microsoft Azure, Kubernetes, DevOps and OpenChoreo.
+<blockquote>Most teams I’ve worked with keep their real secrets in one place, such as 1Password or HashiCorp Vault, and run their workloads on AWS…
 Continue reading on Medium »</blockquote>
 
 <br/>
 <h1><a href=https://medium.com/tag/kubernetes/recommended target="_blank" rel="noopener noreferrer">Kubernetes</a></h1>
-<h3>1. The DevOps Tools I Still Expect You to Master. Here’s How I Test Each One - <a href="https://medium.com/@it-craftsman/the-devops-tools-i-still-expect-you-to-master-heres-how-i-test-each-one-8cdf273ae547?source=rss------kubernetes-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>1. Securing software supply chains beyond simple image signatures - <a href="https://medium.com/@meghraj312002/securing-software-supply-chains-beyond-simple-image-signatures-7f55412faa04?source=rss------kubernetes-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
-✍️ **posted by `itcraftsman`**
+✍️ **posted by `Meghraj Patil`**
 
-<blockquote>Kubernetes, Linux, Git, Terraform, CI/CD, containers, Helm, Ansible and observability, each with one small broken problem.
+<blockquote>Provenance records mean nothing if the build pipeline allows silent modifications after compilation.
 Continue reading on Medium »</blockquote>
 
-<h3>2. Beyond Certifications: How Far Can $100 in Azure Student Credits Take a Software Engineer? - <a href="https://medium.com/@savisaluwadana/beyond-certifications-how-far-can-100-in-azure-student-credits-take-a-software-engineer-dee24439dae4?source=rss------kubernetes-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>2. Kubernetes 1.36 ‘Haru’: What Actually Matters in This Release - <a href="https://medium.com/todea-engineering/kubernetes-1-36-haru-what-actually-matters-in-this-release-d648ff3ca1af?source=rss------kubernetes-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
-✍️ **posted by `Savi Saluwadana`**
+✍️ **posted by `Ivan Porta`**
 
-<blockquote>Designing a cost-conscious cloud-native engineering laboratory with Microsoft Azure, Kubernetes, DevOps and OpenChoreo.
+<blockquote>A practitioner’s walkthrough of Kubernetes 1.36 grouped by the SIG that owns each change: auth, node, scheduling, storage, and DRA.
+Continue reading on Todea Engineering »</blockquote>
+
+<h3>3. Linkerd Explained: The Service Mesh That Stays Out of Your Way - <a href="https://medium.com/todea-engineering/linkerd-explained-the-service-mesh-that-stays-out-of-your-way-c75bb9d9a2f3?source=rss------kubernetes-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+
+✍️ **posted by `Ivan Porta`**
+
+<blockquote>A practitioner’s guide to Linkerd: what makes its Rust-based micro-proxy different, when it outperforms Istio, and how to run it in…
+Continue reading on Todea Engineering »</blockquote>
+
+<h3>4. Kinference Explained: A Control Plane That Knows Your Prompt - <a href="https://medium.com/todea-engineering/kinference-explained-a-control-plane-that-knows-your-prompt-8f5edabb91ff?source=rss------kubernetes-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+
+✍️ **posted by `Ivan Porta`**
+
+<blockquote>How Kinference sends each LLM request to the replica with the lowest predicted time to first token, benchmarked on GKE against a plain…
+Continue reading on Todea Engineering »</blockquote>
+
+<h3>5. The eMudhra CA Compromise: Why Patching Kubernetes Nodes Isn’t Enough - <a href="https://medium.com/todea-engineering/the-emudhra-ca-compromise-why-patching-kubernetes-nodes-isnt-enough-f026a9c7a55d?source=rss------kubernetes-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+
+✍️ **posted by `Ivan Porta`**
+
+<blockquote>How the eMudhra CA key compromise affects Kubernetes nodes, container images, application runtimes, and CA bundles, and where each layer…
+Continue reading on Todea Engineering »</blockquote>
+
+<h3>6. Your App Runs on Open Source. So Why Can’t You Move It? - <a href="https://medium.com/@kamidu/your-app-runs-on-open-source-so-why-cant-you-move-it-ea089d114142?source=rss------kubernetes-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+
+✍️ **posted by `Kamidu Sachith Punchihewa`**
+
+<blockquote>What a 1956 oil tanker, two messy license changes, and your infrastructure code have in common
 Continue reading on Medium »</blockquote>
 
-<h3>3. How to Stay Updated with the Latest Cloud and DevOps News in One Place - <a href="https://medium.com/@salahsaid1/how-to-stay-updated-with-the-latest-cloud-and-devops-news-in-one-place-5a03ddb59af1?source=rss------kubernetes-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>7. Cluster API ile MAAS üzerinde Kubernetes Cluster Kurma - <a href="https://fatihyallic.medium.com/cluster-api-ile-maas-%C3%BCzerinde-kubernetes-cluster-kurma-338d29e47282?source=rss------kubernetes-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
-✍️ **posted by `Salah Said`**
+✍️ **posted by `Fatih Yallic`**
 
-<blockquote>Since I started learning Cloud Computing and DevOps, I've always wanted to stay updated with the latest news, articles, and developments…
+<blockquote>Merhabalar, önceki yazımızda Cluster API nedir, temel bileşenleri ve mimarisi nedir, cluster oluşturmak için gerekli kaynaklar nedir…
 Continue reading on Medium »</blockquote>
 
-<h3>4. Kubernetes Explained Through Real-World Problems: From Pods to Operators - <a href="https://medium.com/@hemanthgogineni5/kubernetes-explained-through-real-world-problems-from-pods-to-operators-37fa294c8f5e?source=rss------kubernetes-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>8. Scaling Distributed LLM Inference on Kubernetes with llm-d - <a href="https://medium.com/@apise81/scaling-distributed-llm-inference-on-kubernetes-with-llm-d-b29cf91623f8?source=rss------kubernetes-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
-✍️ **posted by `Hemanthgogineni`**
+✍️ **posted by `Abhishek Pise`**
 
-<blockquote>Stop memorizing Kubernetes concepts. Start understanding why they exist.
+<blockquote>Serving Large Language Models (LLMs) in production is a high-stakes balancing act between compute cost, memory efficiency, and user…
 Continue reading on Medium »</blockquote>
-
-<h3>5.  Two Developers Overwrite Each Other’s Work, and Nobody Knows Which Change Caused a Regression. - <a href="https://medium.com/@arvindverma021/two-developers-overwrite-each-others-work-and-nobody-knows-which-change-caused-a-regression-4e33b81a4245?source=rss------kubernetes-5" target="_blank" rel="noopener noreferrer">link</a></h3>
-
-✍️ **posted by `Arvind Verma`**
-
-<blockquote>🚀 A practical DevOps guide to version control, team collaboration, and tracking code changes.
-Continue reading on Medium »</blockquote>
-
-<h3>6. Kubernetes Added More Spring Boot Pods. Why Did p99 Get Worse? - <a href="https://medium.com/@theturtlecode/kubernetes-added-more-spring-boot-pods-why-did-p99-get-worse-3805eea7f20d?source=rss------kubernetes-5" target="_blank" rel="noopener noreferrer">link</a></h3>
-
-✍️ **posted by `The Turtle Code`**
-
-<blockquote>This story was drafted with ChatGPT.
-Continue reading on Medium »</blockquote>
-
-<h3>7.  Your Kubernetes cluster has enough CPU and memory. So why is your Pod still stuck in Pending? - <a href="https://medium.com/@ambicakesanakurthy3014/your-kubernetes-cluster-has-enough-cpu-and-memory-so-why-is-your-pod-still-stuck-in-pending-39d473425304?source=rss------kubernetes-5" target="_blank" rel="noopener noreferrer">link</a></h3>
-
-✍️ **posted by `Ambicakesanakurthy`**
-
-<blockquote>One common mistake in Kubernetes troubleshooting is assuming that available resources automatically mean a Pod can be scheduled.
-Continue reading on Medium »</blockquote>
-
-<h3>8. Kubernetes Multi-Tenancy at Scale: Namespace as a Service - <a href="https://medium.com/@sravan.aki/kubernetes-multi-tenancy-at-scale-namespace-as-a-service-c46edda49b38?source=rss------kubernetes-5" target="_blank" rel="noopener noreferrer">link</a></h3>
-
-✍️ **posted by `Sravan Aki`**
-
-<blockquote>How platform teams can give application teams self-service Kubernetes environments without sacrificing governance
-Continue reading on Medium »</blockquote>
-
-<h3>9. Kubernetes 1.37: The Changes Platform Engineers Actually Need to Act On - <a href="https://medium.com/kotaicode/kubernetes-1-37-the-changes-platform-engineers-actually-need-to-act-on-3ff459222328?source=rss------kubernetes-5" target="_blank" rel="noopener noreferrer">link</a></h3>
-
-✍️ **posted by `Tom Jose | DevOps`**
-
-<blockquote>67 enhancements, and about ten that touch your clusters. Here’s which ones, and what to run before you upgrade.
-Continue reading on kotaicode »</blockquote>
 
 <br/>
 <h1><a href=https://medium.com/tag/docker/recommended target="_blank" rel="noopener noreferrer">Docker</a></h1>
-<h3>1. How to Stay Updated with the Latest Cloud and DevOps News in One Place - <a href="https://medium.com/@salahsaid1/how-to-stay-updated-with-the-latest-cloud-and-devops-news-in-one-place-5a03ddb59af1?source=rss------docker-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>1. Why Docker’s 64 MiB /dev/shm Aborts PostgreSQL 18 Parallel Queries: timescaledb-ha:pg18 Internals - <a href="https://medium.com/@dx_13752/why-dockers-64-mib-dev-shm-aborts-postgresql-18-parallel-queries-timescaledb-ha-pg18-internals-185bd549eb20?source=rss------docker-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
-✍️ **posted by `Salah Said`**
+✍️ **posted by `Richard King`**
 
-<blockquote>Since I started learning Cloud Computing and DevOps, I've always wanted to stay updated with the latest news, articles, and developments…
+<blockquote>Author: Richard King / Ubinity AI
 Continue reading on Medium »</blockquote>
 
-<h3>2. Kubernetes Explained Through Real-World Problems: From Pods to Operators - <a href="https://medium.com/@hemanthgogineni5/kubernetes-explained-through-real-world-problems-from-pods-to-operators-37fa294c8f5e?source=rss------docker-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>2. Dari VM ke Platform: Memasang Nginx, PHP-FPM, dan MySQL dengan Docker di Server Lab ITN - <a href="https://medium.com/@analeeu740/dari-vm-ke-platform-memasang-nginx-php-fpm-dan-mysql-dengan-docker-di-server-lab-itn-a171ab32ca97?source=rss------docker-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
-✍️ **posted by `Hemanthgogineni`**
+✍️ **posted by `Analeeu`**
 
-<blockquote>Stop memorizing Kubernetes concepts. Start understanding why they exist.
+<blockquote>Lanjutan tugas Cloud Computing: menaikkan VM Debian dari IaaS menjadi PaaS, dengan latihan dulu di laptop karena servernya sempat mati.
 Continue reading on Medium »</blockquote>
 
-<h3>3.  Two Developers Overwrite Each Other’s Work, and Nobody Knows Which Change Caused a Regression. - <a href="https://medium.com/@arvindverma021/two-developers-overwrite-each-others-work-and-nobody-knows-which-change-caused-a-regression-4e33b81a4245?source=rss------docker-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>3. Zero-Downtime Deployments for Slow-Starting Java Apps on EC2 with Docker Compose and Nginx - <a href="https://medium.com/@calebackom/zero-downtime-deployments-for-slow-starting-java-apps-on-ec2-with-docker-compose-and-nginx-2a409f2415a8?source=rss------docker-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
-✍️ **posted by `Arvind Verma`**
+✍️ **posted by `Caleb Poku Ackom`**
 
-<blockquote>🚀 A practical DevOps guide to version control, team collaboration, and tracking code changes.
+<blockquote>When a Spring Boot backend takes 60 to 90 seconds to boot, a standard docker compose up -d deployment becomes painful fast. By default…
 Continue reading on Medium »</blockquote>
 
-<h3>4. The Docker Image Worked on Your Mac. Why Did Kubernetes Say exec format error? - <a href="https://medium.com/@theturtlecode/the-docker-image-worked-on-your-mac-why-did-kubernetes-say-exec-format-error-4fbbced79714?source=rss------docker-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>4. HashiCorp Asked Customers to Pause Automatic Upgrades, So I Listed What Updates Itself on My Server - <a href="https://medium.com/@josepollman/hashicorp-asked-customers-to-pause-automatic-upgrades-so-i-listed-what-updates-itself-on-my-server-04012e7f3cec?source=rss------docker-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
-✍️ **posted by `The Turtle Code`**
+✍️ **posted by `Josepollman`**
 
-<blockquote>This story was drafted with ChatGPT.
+<blockquote>Its bulletin separates what has been checked from what is still being checked. My invoice-fraud site gives the same advice for a changed…
 Continue reading on Medium »</blockquote>
 
-<h3>5. Day 06/24 — Docker Bind Mounts and tmpfs: Share Data Between Host and Containers  - <a href="https://medium.com/@akulasaikiran/day-06-24-docker-bind-mounts-and-tmpfs-share-data-between-host-and-containers-56a00a54b75d?source=rss------docker-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>5. An Open Port Is a Symptom. The Real Question Is Who Exposed It. - <a href="https://medium.com/@dhyaandk11/an-open-port-is-a-symptom-the-real-question-is-who-exposed-it-4ba79e43348a?source=rss------docker-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
-✍️ **posted by `Akula-saikiran`**
+✍️ **posted by `Dhyaandk`**
 
-<blockquote>24 Days of Docker Challenge | Day 06
+<blockquote>The infrastructure visibility problem facing India’s growing developer ecosystem, and why security tools need to explain more than what…
 Continue reading on Medium »</blockquote>
 
-<h3>6. Stop Pasting Whole Docker Build Logs Into Your LLM - <a href="https://medium.com/@grokybotster/stop-pasting-whole-docker-build-logs-into-your-llm-c9379cafbfe3?source=rss------docker-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>6. Docker Compose in Production: A Practical Single-Server Setup - <a href="https://medium.com/@atalaykeskin-gyro/docker-compose-in-production-a-practical-single-server-setup-eded234428b5?source=rss------docker-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
-✍️ **posted by `Grokybotster`**
+✍️ **posted by `Atalay Keskin | GYRO`**
 
-<blockquote>A docker build fails. You rerun it with --progress=plain, copy everything the terminal printed, and paste it into the chat with "fix this."…
+<blockquote>Reverse proxy, persistent volumes, health checks and updates without Kubernetes
 Continue reading on Medium »</blockquote>
 
-<h3>7. Helm vs Kustomize in 2026: The Complete Guide (Kubernetes v1.37 + Helm 4) - <a href="https://medium.com/@429abi/helm-vs-kustomize-in-2026-the-complete-guide-kubernetes-v1-37-helm-4-1ae72110611f?source=rss------docker-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>7. The Root of the Tree: Why Linux Is the Real Foundation of Cloud, DevOps, and SRE - <a href="https://medium.com/@harshdharmawat/the-root-of-the-tree-why-linux-is-the-real-foundation-of-cloud-devops-and-sre-53b119602254?source=rss------docker-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
-✍️ **posted by `Muhammad Absar Ul Haq`**
+✍️ **posted by `Harsh Dharmawat`**
 
-<blockquote>Which one should you use, when should you use both, and what changed in Helm 4 that most comparison articles still get wrong?
+<blockquote>When you look at a modern Cloud or DevOps roadmap, it is easy to get distracted by the shiny branches at the top - Terraform, Docker…
+Continue reading on Medium »</blockquote>
+
+<h3>8. Building a CI/CD Pipeline Taught Me Where Trust Actually Breaks Down - <a href="https://medium.com/devsecops-community/building-a-ci-cd-pipeline-taught-me-where-trust-actually-breaks-down-1955cad5b621?source=rss------docker-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+
+✍️ **posted by `Pamelapatrick`**
+
+<blockquote>Notes from containerizing a microservices application, one quality gate at a time
+Continue reading on devsecops-community »</blockquote>
+
+<h3>9. Building a VLAN-Based OpenShift Virtualization Lab with MikroTik CHR, Proxmox, NMState and Multus - <a href="https://medium.com/@tradingcontentdrive/building-a-vlan-based-openshift-virtualization-lab-with-mikrotik-chr-proxmox-nmstate-and-multus-069f62bbce26?source=rss------docker-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+
+✍️ **posted by `Manohar Shetty`**
+
+<blockquote>This blog documents the end-to-end implementation of a VLAN-based virtualization lab using Proxmox, MikroTik Cloud Hosted Router (CHR)…
 Continue reading on Medium »</blockquote>
 
 <br/>
 <h1><a href=https://medium.com/tag/reactjs/recommended target="_blank" rel="noopener noreferrer">ReactJS</a></h1>
-<h3>1. Beyond the Benchmark: What Changed When I Upgraded a Real React App to Ionify 0.1.39 - <a href="https://medium.com/@khaledm.adelsalem/beyond-the-benchmark-what-changed-when-i-upgraded-a-real-react-app-to-ionify-0-1-39-c54267b05f70?source=rss------reactjs-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>1. Meta E5 Frontend Interview Experience | 85 LPA | 2026 - <a href="https://medium.com/frontend-army/meta-e5-frontend-interview-experience-85-lpa-2026-82e39485509c?source=rss------reactjs-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+
+✍️ **posted by `Gourav Hammad`**
+
+<blockquote>This is an interview experience shared by a candidate for Meta’s E5 Frontend Engineer role (Bengaluru).
+Continue reading on Frontend Army ⭐ »</blockquote>
+
+<h3>2. Best RAG Studio: Build and Visualize AI-Powered RAG Pipelines with React Flow - <a href="https://visualflow.medium.com/best-rag-studio-build-and-visualize-ai-powered-rag-pipelines-with-react-flow-dc231ace6ea2?source=rss------reactjs-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+
+✍️ **posted by `Visual Flow ~ React flow Templates`**
+
+<blockquote>Building an AI application that can understand private documents, retrieve relevant information, and generate context-aware responses…
+Continue reading on Medium »</blockquote>
+
+<h3>3. Beyond the Benchmark: What Changed When I Upgraded a Real React App to Ionify 0.1.39 - <a href="https://medium.com/@khaledm.adelsalem/beyond-the-benchmark-what-changed-when-i-upgraded-a-real-react-app-to-ionify-0-1-39-c54267b05f70?source=rss------reactjs-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
 ✍️ **posted by `Khaled Salem`**
 
 <blockquote>Inside Ionify — Real production measurements, Tailwind improvements, and a different way to think about unnecessary build work.
 Continue reading on Medium »</blockquote>
 
-<h3>2. Sayforce: Seven AI Brains in Relay Keep This Salesforce Fox Awake - <a href="https://medium.com/@debajyotighosh200017/sayforce-seven-ai-brains-in-relay-keep-this-salesforce-fox-awake-eb1c6b7fc2de?source=rss------reactjs-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>4. Sayforce: Seven AI Brains in Relay Keep This Salesforce Fox Awake - <a href="https://medium.com/@debajyotighosh200017/sayforce-seven-ai-brains-in-relay-keep-this-salesforce-fox-awake-eb1c6b7fc2de?source=rss------reactjs-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
 ✍️ **posted by `Debajyoti Ghosh`**
 
@@ -733,28 +781,28 @@ Continue reading on Medium »</blockquote>
 Creating a lead means a form. Converting it means a wizard. Building a quote means a…
 Continue reading on Medium »</blockquote>
 
-<h3>3. Building a Scalable Full-Stack React Application: Architecture, Immer.js - <a href="https://medium.com/@dararah06/building-a-scalable-full-stack-react-application-architecture-immer-js-739ba7790183?source=rss------reactjs-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>5. Building a Scalable Full-Stack React Application: Architecture, Immer.js - <a href="https://medium.com/@dararah06/building-a-scalable-full-stack-react-application-architecture-immer-js-739ba7790183?source=rss------reactjs-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
 ✍️ **posted by `Dararah`**
 
 <blockquote>A practical architectural guide using Next.js, TypeScript, PostgreSQL, Prisma and a Point of Sale (POS) system as a reference project.
 Continue reading on Medium »</blockquote>
 
-<h3>4. Best Reasons to Choose Full-Stack Development in 2027 - <a href="https://medium.com/@redapplelearninginstitute/best-reasons-to-choose-full-stack-development-in-2027-cbea8ace0c29?source=rss------reactjs-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>6. Best Reasons to Choose Full-Stack Development in 2027 - <a href="https://medium.com/@redapplelearninginstitute/best-reasons-to-choose-full-stack-development-in-2027-cbea8ace0c29?source=rss------reactjs-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
 ✍️ **posted by `Redapplelearninginstitute`**
 
 <blockquote>The thing is that, to be very honest we live in a tech driven world. And in this scenario if you are searching for a career option which…
 Continue reading on Medium »</blockquote>
 
-<h3>5. InMobi Frontend Engineer Interview Experience | 30 LPA | 2026 - <a href="https://medium.com/frontend-army/inmobi-frontend-engineer-interview-experience-30-lpa-2026-1dd41d1b8122?source=rss------reactjs-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>7. InMobi Frontend Engineer Interview Experience | 30 LPA | 2026 - <a href="https://medium.com/frontend-army/inmobi-frontend-engineer-interview-experience-30-lpa-2026-1dd41d1b8122?source=rss------reactjs-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
 ✍️ **posted by `Gourav Hammad`**
 
 <blockquote>This is an interview experience shared by a candidate for InMobi’s Software Engineer role with a frontend focus (Bengaluru).
 Continue reading on Frontend Army ⭐ »</blockquote>
 
-<h3>6. Introducing @serotask/ngx-qr: A Cross-Framework QR Code Generator & Scanner Toolkit - <a href="https://medium.com/@satendra2rajput/introducing-serotask-ngx-qr-a-cross-framework-qr-code-generator-scanner-toolkit-0963171e588d?source=rss------reactjs-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>8. Introducing @serotask/ngx-qr: A Cross-Framework QR Code Generator & Scanner Toolkit - <a href="https://medium.com/@satendra2rajput/introducing-serotask-ngx-qr-a-cross-framework-qr-code-generator-scanner-toolkit-0963171e588d?source=rss------reactjs-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
 ✍️ **posted by `Satendra Rajput`**
 
@@ -763,60 +811,60 @@ Continue reading on Medium »</blockquote>
 
 <br/>
 <h1><a href=https://medium.com/tag/nextjs/recommended target="_blank" rel="noopener noreferrer">NextJS</a></h1>
-<h3>1. I couldn’t pick one lane, so I built a portfolio for all of them - <a href="https://medium.com/@mazharulislam3569/i-couldnt-pick-one-lane-so-i-built-a-portfolio-for-all-of-them-981a67fa3212?source=rss------nextjs-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>1. The 2027 AI SaaS Survival Guide: 7 Hidden Architectural Bombs Destroying Modern Startups - <a href="https://thush97.medium.com/the-2027-ai-saas-survival-guide-7-hidden-architectural-bombs-destroying-modern-startups-211bca4f05c7?source=rss------nextjs-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
-✍️ **posted by `Mazharul Islam`**
+✍️ **posted by `Thushara`**
 
-<blockquote>What “Creative Technologist” means to me, and how I put code, design, motion and photography on one website.
+<blockquote>An Enterprise CTO Autopsy: From AI Agent SSRF and Next.js 16 Server Action leaks to Zero-Downtime Postgres locks, GDPR Vector erasure, and…
 Continue reading on Medium »</blockquote>
 
-<h3>2. Affiliate Marketing Website Template: What to Look For Before You Build - <a href="https://designtocodes.medium.com/affiliate-marketing-website-template-what-to-look-for-before-you-build-f8ec01e54a9a?source=rss------nextjs-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>2. Building Tarang: How I Built an Open-Source Music Streaming Platform (and Kept It Alive on a Rooted… - <a href="https://medium.com/@someshtiwari.in/building-tarang-how-i-built-an-open-source-music-streaming-platform-and-kept-it-alive-on-a-rooted-ea381062ccba?source=rss------nextjs-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
-✍️ **posted by `DesignToCodes`**
+✍️ **posted by `Someshxd`**
 
-<blockquote>What an affiliate marketing website template needs: review and comparison pages, FTC-style disclosure, correct link attributes and speed.
+<blockquote>Every developer has built a side project that started as “let me just fix one annoyance” and turned into a full-stack rabbit hole.
 Continue reading on Medium »</blockquote>
 
-<h3>3. React2Keys: What 50,000+ Stolen Credentials Teach Us About Patching and Secrets - <a href="https://medium.com/@hs2038304/react2keys-what-50-000-stolen-credentials-teach-us-about-patching-and-secrets-41ae918a50c4?source=rss------nextjs-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>3. Zod Validation: Your Form Checks the Email, Your Server Doesn't - <a href="https://medium.com/@koriigami/zod-validation-your-form-checks-the-email-your-server-doesnt-de49d2c46d1e?source=rss------nextjs-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
-✍️ **posted by `Harsh Sharma`**
+✍️ **posted by `Ketan Damle`**
 
-<blockquote>A calm, practical read of CloudSEK’s 30 Nov 2026 report on the React2Shell credential-theft campaign: patch, rotate, and shrink what each…
+<blockquote>The red “invalid email” message only runs in the browser. A five-minute test of what your server accepts, and the prompt that gets your AI…
 Continue reading on Medium »</blockquote>
 
-<h3>4. Why Modern Businesses Need Connected Systems, Not Just More Software - <a href="https://medium.com/@devpatternlabs/why-modern-businesses-need-connected-systems-not-just-more-software-d7b9b630031f?source=rss------nextjs-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>4. Every Deploy Emptied Our Cache. Next.js 16.5 Can Stop That, If Your Code Lets It - <a href="https://medium.com/@faisalmujtaba/every-deploy-emptied-our-cache-next-js-16-5-can-stop-that-if-your-code-lets-it-9c2af9c8784e?source=rss------nextjs-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
-✍️ **posted by `Dev Pattern Labs`**
+✍️ **posted by `Faisal Mujtaba`**
 
-<blockquote>Most businesses don’t have a shortage of software.
+<blockquote>‘use cache: remote’ can now carry entries across deployments, but a few quiet patterns in your code decide whether yours actually do.
 Continue reading on Medium »</blockquote>
 
-<h3>5. Next.js Server APIs Mistakes You’re Probably Making - <a href="https://medium.com/modern-web/next-js-server-apis-mistakes-youre-probably-making-f9f740335902?source=rss------nextjs-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>5. Module Federation with Next.js 16 App Router: What Actually Works - <a href="https://medium.com/advanced-frontend-architecture/module-federation-with-next-js-16-app-router-what-actually-works-3ac95a420572?source=rss------nextjs-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+
+✍️ **posted by `Collins Rodri`**
+
+<blockquote>If you search for “Module Federation with Next.js”, most of what you find assumes a webpack plugin and the Pages Router. That combination…
+Continue reading on Advanced Frontend Architecture »</blockquote>
+
+<h3>6. What to Check Before You Ship a Next.js Deployment Adapter - <a href="https://medium.com/modern-web/what-to-check-before-you-ship-a-next-js-deployment-adapter-32de51228221?source=rss------nextjs-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
 ✍️ **posted by `bytebantz`**
 
-<blockquote>This article covers 19 of these mistakes across nine server APIs: after, cacheLife, cacheTag, catchError, connection, cookies, draftMode…
+<blockquote>Deleting the previous deployment’s static files after each deploy looks like good housekeeping. But Next.js serves immutable assets from…
 Continue reading on Modern Web »</blockquote>
 
-<h3>6. What my new Next.js site's first 49 Google clicks actually show (and what they don't) - <a href="https://medium.com/@vishal_solanki/what-my-new-next-js-sites-first-49-google-clicks-actually-show-and-what-they-don-t-900d973a90e5?source=rss------nextjs-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>7. Most Next.js tutorials stop right where production gets hard - <a href="https://medium.com/@iskandar.elakbar99/most-next-js-tutorials-stop-right-where-production-gets-hard-e80c37130ff6?source=rss------nextjs-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
-✍️ **posted by `Vishal Solanki`**
+✍️ **posted by `KandZ- Tuts`**
 
-<blockquote>This site’s Search Console data starts on 19 October 2026.
+<blockquote>The gap between “hello world” and production Next.js
 Continue reading on Medium »</blockquote>
 
-<h3>7. Audit Your Website Speed, Google Crawl Health & AI Readiness in Seconds (Free Tool) - <a href="https://medium.com/@devpatternlabs/audit-your-website-speed-google-crawl-health-ai-readiness-in-seconds-free-tool-ee483b5a5930?source=rss------nextjs-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>8. Why I build small business websites with Next.js instead of WordPress - <a href="https://medium.com/@ryzesystems.io/why-i-build-small-business-websites-with-next-js-instead-of-wordpress-b5cdef946883?source=rss------nextjs-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
-✍️ **posted by `Dev Pattern Labs`**
+✍️ **posted by `Niels Ryze`**
 
-<blockquote>Most businesses lose qualified traffic and ad spend before their homepage even finishes loading.
-Continue reading on Medium »</blockquote>
-
-<h3>8. What are the best Storyblok agencies in Europe? 8 partners compared for 2027 - <a href="https://medium.com/@web-design-development-insider/what-are-the-best-storyblok-agencies-in-europe-8-partners-compared-for-2027-de15ecaec22b?source=rss------nextjs-5" target="_blank" rel="noopener noreferrer">link</a></h3>
-
-✍️ **posted by `Web design & development insider`**
-
-<blockquote>Storyblok gives marketing teams a visual editor and gives developers a component-based, API-first content layer. Whether that combination…
+<blockquote>I’m Niels, a founder based in Switzerland. I build custom websites and tools for small businesses and tradesmen, and I do it in public.
 Continue reading on Medium »</blockquote>
 
 <br/>
@@ -865,47 +913,47 @@ Continue reading on Medium »</blockquote>
 
 <br/>
 <h1><a href=https://medium.com/tag/javascript-development/recommended target="_blank" rel="noopener noreferrer">JavaScript</a></h1>
-<h3>1. Java for Beginners: Building Your First Banking Application With Core Java - <a href="https://medium.com/@justacademyseo/java-for-beginners-building-your-first-banking-application-with-core-java-eaa5e390730b?source=rss------javascript_development-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>1. Why Does Your Java Application Become Slow When More People Use It? - <a href="https://medium.com/@futuregtechnologies/why-does-your-java-application-become-slow-when-more-people-use-it-96b958ee76ec?source=rss------javascript_development-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+
+✍️ **posted by `Future Gen`**
+
+<blockquote>Picture yourself working on and testing a Java application. You can successfully interact with it and navigate around it. Yet, when the…
+Continue reading on Medium »</blockquote>
+
+<h3>2. Java for Beginners: Building Your First Banking Application With Core Java - <a href="https://medium.com/@justacademyseo/java-for-beginners-building-your-first-banking-application-with-core-java-eaa5e390730b?source=rss------javascript_development-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
 ✍️ **posted by `Roshan Chaturvedi`**
 
 <blockquote>Picture a child sitting at the kitchen table with a jar of coins.
 Continue reading on Medium »</blockquote>
 
-<h3>2. JavaScript Array Performance Explained: The Hidden Costs Behind map(), filter(), sort(), and Loops - <a href="https://javascript.plainenglish.io/javascript-array-performance-explained-the-hidden-costs-behind-map-filter-sort-and-loops-bdf7dd9a927d?source=rss------javascript_development-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>3. JavaScript Array Performance Explained: The Hidden Costs Behind map(), filter(), sort(), and Loops - <a href="https://javascript.plainenglish.io/javascript-array-performance-explained-the-hidden-costs-behind-map-filter-sort-and-loops-bdf7dd9a927d?source=rss------javascript_development-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
 ✍️ **posted by `Zayd Islam`**
 
 <blockquote>JavaScript Mastery Series Part 50
 Continue reading on JavaScript in Plain English »</blockquote>
 
-<h3>3. Each Request Takes One Second. Why Does the Page Take Three? - <a href="https://medium.com/@chtklc40/each-request-takes-one-second-why-does-the-page-take-three-9b4aa4b84e90?source=rss------javascript_development-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>4. Each Request Takes One Second. Why Does the Page Take Three? - <a href="https://medium.com/@chtklc40/each-request-takes-one-second-why-does-the-page-take-three-9b4aa4b84e90?source=rss------javascript_development-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
 ✍️ **posted by `GeoNomad`**
 
 <blockquote>Imagine a profile page that loads three things: the user’s name, notifications, and settings. The page feels a little slow. You open the…
 Continue reading on Medium »</blockquote>
 
-<h3>4. The Two-Protocol Stack: How Server MCP Apps, Experimental WebMCP, and Multilingual GEO Work… - <a href="https://medium.com/@raghav_agarwal/the-two-protocol-stack-how-server-mcp-apps-experimental-webmcp-and-multilingual-geo-work-128b76e55283?source=rss------javascript_development-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>5. The Two-Protocol Stack: How Server MCP Apps, Experimental WebMCP, and Multilingual GEO Work… - <a href="https://medium.com/@raghav_agarwal/the-two-protocol-stack-how-server-mcp-apps-experimental-webmcp-and-multilingual-geo-work-128b76e55283?source=rss------javascript_development-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
 ✍️ **posted by `Raghav Agarwal`**
 
 <blockquote>AI engineering teams in late 2026 keep conflating two distinct protocol layers — and leaving a third layer broken across languages…
 Continue reading on Medium »</blockquote>
 
-<h3>5. full stack developer course with placement in hyderabad - <a href="https://medium.com/@vvcube6/full-stack-developer-course-with-placement-in-hyderabad-63d5ab4cdba2?source=rss------javascript_development-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>6. full stack developer course with placement in hyderabad - <a href="https://medium.com/@vvcube6/full-stack-developer-course-with-placement-in-hyderabad-63d5ab4cdba2?source=rss------javascript_development-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
 ✍️ **posted by `Vvcube`**
 
 <blockquote>Java Course in Hyderabad: Learn Core Java and Build Real-World Programming Skills
 Continue reading on Medium »</blockquote>
-
-<h3>6. JavaScript Array Grouping Explained: Master Object.groupBy() and Map.groupBy() Like a Pro - <a href="https://javascript.plainenglish.io/javascript-array-grouping-explained-master-object-groupby-and-map-groupby-like-a-pro-70f2a3730358?source=rss------javascript_development-5" target="_blank" rel="noopener noreferrer">link</a></h3>
-
-✍️ **posted by `Zayd Islam`**
-
-<blockquote>JavaScript Mastery Series Part 49
-Continue reading on JavaScript in Plain English »</blockquote>
 
 <br/>
 <h1><a href=https://medium.com/tag/typescript-tips/recommended target="_blank" rel="noopener noreferrer">TypeScript</a></h1>
@@ -967,139 +1015,104 @@ Continue reading on Medium »</blockquote>
 
 <br/>
 <h1><a href=https://medium.com/tag/nodejs/recommended target="_blank" rel="noopener noreferrer">NodeJS</a></h1>
-<h3>1. Writing High-Performance Background Workers with BullMQ and Redis in Node.js - <a href="https://medium.com/@manishpatil3051/writing-high-performance-background-workers-with-bullmq-and-redis-in-node-js-5dae418528c7?source=rss------nodejs-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>1. Our contact form saved every message and emailed none of them - <a href="https://medium.com/@alexeybulatnikov/our-contact-form-saved-every-message-and-emailed-none-of-them-0be6efe280c4?source=rss------nodejs-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
-✍️ **posted by `Manish Patil`**
+✍️ **posted by `Aleksei Bulatnikov`**
 
-<blockquote>Stop blocking your Express HTTP requests with slow emails, PDF generation, and image resizing. Here is how to offload heavy work to…
+<blockquote>Outbound port 25 is closed on most cloud servers. What we changed, and how we filter the bots that found the form first.
 Continue reading on Medium »</blockquote>
 
-<h3>2. Cron jobs em Node.js: como evitar que a mesma tarefa execute duas vezes - <a href="https://medium.com/@lucaspereiradesouzat/cron-jobs-em-node-js-como-evitar-que-a-mesma-tarefa-execute-duas-vezes-1743731c3e0c?source=rss------nodejs-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>2. DoorDash Breach Exposed 274M Emails. Add a Breached Password Check to Your Signup in 20 Lines - <a href="https://medium.com/@navadiyaha/doordash-leaked-274-million-emails-add-a-breached-password-check-to-your-signup-in-20-lines-55ec663d1b4c?source=rss------nodejs-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
-✍️ **posted by `Lucas Pereira de Souza`**
+✍️ **posted by `Harsh N.`**
 
-<blockquote>Entenda por que tarefas agendadas podem se repetir em aplicações com múltiplas instâncias e quais estratégias ajudam a evitar problemas.
+<blockquote>A small Node.js function that blocks leaked passwords without ever sending the password anywhere
 Continue reading on Medium »</blockquote>
 
-<h3>3. How to Check Comments for Hidden Threats in Node.js - <a href="https://cloudmersive.medium.com/how-to-check-comments-for-hidden-threats-in-node-js-58bbf27a3271?source=rss------nodejs-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>3. Node.js Backend: What to Ask Before You Hire a Developer - <a href="https://medium.com/@oprezoindia/node-js-backend-what-to-ask-before-you-hire-a-developer-9498445dcd5a?source=rss------nodejs-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
-✍️ **posted by `Cloudmersive`**
+✍️ **posted by `Oprezo India`**
 
-<blockquote>The classic home of a stored Cross-Site Scripting (XSS) attack is a comment box, bio, review, or other text field that allows some…
+<blockquote>Node.js Backend: What to Ask Before You Hire a Developer
 Continue reading on Medium »</blockquote>
 
-<h3>4. Five PDFs Froze My Production Server for 43 Minutes - <a href="https://medium.com/@premdeepnawada/five-pdfs-froze-my-production-server-for-43-minutes-620146f1d03a?source=rss------nodejs-5" target="_blank" rel="noopener noreferrer">link</a></h3>
-
-✍️ **posted by `Prem Deep`**
-
-<blockquote>What a Linux server does when memory runs out, and how to make a runaway service restart instead of freezing everything
-Continue reading on Medium »</blockquote>
-
-<h3>5. How to Block Bot and Tor Traffic with a NestJS Guard in Node.js - <a href="https://cloudmersive.medium.com/how-to-block-bot-and-tor-traffic-with-a-nestjs-guard-in-node-js-d50512645a11?source=rss------nodejs-5" target="_blank" rel="noopener noreferrer">link</a></h3>
-
-✍️ **posted by `Cloudmersive`**
-
-<blockquote>Blocking automated and/or anonymized traffic from sensitive routes (e.g., from login, password reset, checkout, etc.) is the type of…
-Continue reading on Medium »</blockquote>
-
-<h3>6. TypeScript 7 for JavaScript Developers: The Two Bugs That Made Me Switch - <a href="https://arnab-k.medium.com/typescript-7-for-javascript-developers-the-two-bugs-that-made-me-switch-2fc9e54635ba?source=rss------nodejs-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>4. Postgres LISTEN/NOTIFY actually scales for a job queue — until it doesn’t - <a href="https://arnab-k.medium.com/postgres-listen-notify-actually-scales-for-a-job-queue-until-it-doesnt-8602bccadb39?source=rss------nodejs-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
 ✍️ **posted by `@rnab`**
 
-<blockquote>add(5, "10") returns 510 in JavaScript. No error, no warning. Just a wrong number that flows into a total, then into an invoice, then into…
+<blockquote>I spent a week ripping Redis out of a small NestJS service.
 Continue reading on Medium »</blockquote>
 
-<h3>7. Add a Redis job queue with BullMQ and your AI agent: retries, backoff, a worker and Postgres… - <a href="https://medium.com/@cloudhike/add-a-redis-job-queue-with-bullmq-and-your-ai-agent-retries-backoff-a-worker-and-postgres-64d0318064c1?source=rss------nodejs-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>5. 3 Ways to Build an Array in JavaScript, and Why One Does Nothing - <a href="https://martin128.medium.com/3-ways-to-build-an-array-in-javascript-and-why-one-does-nothing-96dda024265f?source=rss------nodejs-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
-✍️ **posted by `CloudHike Team`**
+✍️ **posted by `Martin`**
 
-<blockquote>This is week 9 of Build with CloudHike, a weekly series where we build a small, real-world app with an AI coding agent and let CloudHike…
+<blockquote>new Array(N) leaves empty slots that map skips, so the loop you expected never runs.
 Continue reading on Medium »</blockquote>
 
-<h3>8. Stripe authentication_required on off-session payments: recovering saved card and renewal charges… - <a href="https://medium.com/@hanzalasohail8/stripe-authentication-required-on-off-session-payments-recovering-saved-card-and-renewal-charges-163e72dc648e?source=rss------nodejs-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>6. The Keep-Alive Race: Debugging Intermittent ECONNRESET Errors in Node.js - <a href="https://medium.com/@gabor.klinda/the-keep-alive-race-debugging-intermittent-econnreset-errors-in-node-js-47575c9e994b?source=rss------nodejs-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
-✍️ **posted by `Hanzalah Seikhai`**
+✍️ **posted by `Gabor Klinda`**
 
-<blockquote>A saved card worked at checkout. A week later your server charges it for a no-show fee, a usage bill or an upgrade, and Stripe returns a…
+<blockquote>How an intermittent ECONNRESET in a Node.js microservice led us to a connection timeout race between HTTP clients and proxies.
 Continue reading on Medium »</blockquote>
 
-<h3>9. Can this email domain receive mail? MX, null MX and the A-record fallback in Node.js - <a href="https://medium.com/@ali.ahmed.work.dev/can-this-email-domain-receive-mail-mx-null-mx-and-the-a-record-fallback-in-node-js-6c89bd8a9d77?source=rss------nodejs-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>7. Frontend Tools Are More Go And Rust Than JavaScript Now - <a href="https://levelup.gitconnected.com/frontend-tools-are-more-go-and-rust-than-javascript-now-541d8dfb156c?source=rss------nodejs-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
-✍️ **posted by `Ali Ahmed`**
+✍️ **posted by `Akshat Tiwari`**
 
-<blockquote>What a DNS check can and can’t tell you about an email address: MX records, the null MX that says ‘no mail here’, the implicit MX fallback…
-Continue reading on Medium »</blockquote>
-
-<h3>10. When Redis forgets your queue: rebuilding BullMQ jobs from the database after a restart - <a href="https://medium.com/@ali.ahmed.work.dev/when-redis-forgets-your-queue-rebuilding-bullmq-jobs-from-the-database-after-a-restart-22724015e613?source=rss------nodejs-5" target="_blank" rel="noopener noreferrer">link</a></h3>
-
-✍️ **posted by `Ali Ahmed`**
-
-<blockquote>Free and small Redis instances can lose everything on restart, taking queued BullMQ jobs with them. Make the database the record and Redis…
-Continue reading on Medium »</blockquote>
+<blockquote>We love JavaScript.
+Continue reading on Level Up Coding »</blockquote>
 
 <br/>
 <h1><a href=https://medium.com/tag/web-development/recommended target="_blank" rel="noopener noreferrer">Web Development</a></h1>
-<h3>1. Calculating Cake Servings with JavaScript: An Engineering Approach - <a href="https://medium.com/@iskandar.elakbar99/calculating-cake-servings-with-javascript-an-engineering-approach-c4d4a872ed22?source=rss------web_development-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>1. Building a repeatable website evidence archive with screenshots and PDFs - <a href="https://medium.com/@pagecraftapi/building-a-repeatable-website-evidence-archive-with-screenshots-and-pdfs-6c6c41ddd0ec?source=rss------web_development-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
-✍️ **posted by `KandZ- Tuts`**
+✍️ **posted by `Pagecraftapi`**
 
-<blockquote>When scaling for an event, baking isn’t just an art; it’s geometry. Determining exactly how many slices a multi-tiered cake will provide…
+<blockquote>AI-generated. This article was created with AI using Pagecraft’s published Actor documentation. It is free to read and is not paywalled.
 Continue reading on Medium »</blockquote>
 
-<h3>2. Six Signs Your WordPress Site Needs Custom Development - <a href="https://pub.aeosoup.com/six-signs-your-wordpress-site-needs-custom-development-c9d43cb95d79?source=rss------web_development-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>2. How I Deployed a Production-Grade React SPA with Nginx and Vite: SSL, Reverse Proxy, Load Balancing… - <a href="https://medium.com/@fareedahmad888/spa-deployment-nginx-vite-d2f53af47254?source=rss------web_development-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
-✍️ **posted by `Anna Parker | Business & Tech Analyst`**
+✍️ **posted by `Fareed Ahmad`**
 
-<blockquote>When plugins and themes stop saving time, targeted changes may cost less than a rebuild
-Continue reading on AEO Soup »</blockquote>
-
-<h3>3. Pure-TypeScript Imperial Construction Calculators: Concrete Slabs, Post-Frame Pole Barns, and IRC… - <a href="https://medium.com/@simone_37705/pure-typescript-imperial-construction-calculators-concrete-slabs-post-frame-pole-barns-and-irc-efa87d7aa346?source=rss------web_development-5" target="_blank" rel="noopener noreferrer">link</a></h3>
-
-✍️ **posted by `Simone`**
-
-<blockquote>Most online construction calculators are either ad-riddled jQuery forms that hide half their assumptions, or thin LLM wrappers that…
+<blockquote>Environment-based builds, zero-downtime deploys, SPA routing fixes, HTTPS, reverse proxy, load balancing, and a maintenance mode that…
 Continue reading on Medium »</blockquote>
 
-<h3>4. Authentication and Compliance Hydration: An Architectural Review of High-Throughput Casino Nodes - <a href="https://medium.com/@bbbywlmid91/authentication-and-compliance-hydration-an-architectural-review-of-high-throughput-casino-nodes-63897593b92d?source=rss------web_development-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>3. Share a folder from a private bucket without giving anything else away - <a href="https://medium.com/@nubbo/share-a-folder-from-a-private-bucket-without-giving-anything-else-away-197311b6041b?source=rss------web_development-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
-✍️ **posted by `Chicken Road Casino`**
+✍️ **posted by `Nubbo`**
 
-<blockquote>Exploring login orchestration, deposit validation, and cryptographic resilience in modern gaming infrastructures.
+<blockquote>How to send someone a folder from S3, R2 or Wasabi with a password, an end date and a download limit, in code or without it
 Continue reading on Medium »</blockquote>
 
-<h3>5. Authentication and Compliance Hydration: An Architectural Review of High-Throughput Casino Nodes - <a href="https://medium.com/@jordecwva274/authentication-and-compliance-hydration-an-architectural-review-of-high-throughput-casino-nodes-db338c6e3ece?source=rss------web_development-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>4. Transform Your Business with Innovative Web Development and AI Solutions - <a href="https://medium.com/@anayatglobalworks09/transform-your-business-with-innovative-web-development-and-ai-solutions-3db25543ae52?source=rss------web_development-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
-✍️ **posted by `Chicken Road`**
+✍️ **posted by `Anayatglobalworks`**
 
-<blockquote>Exploring login orchestration, deposit validation, and cryptographic resilience in modern gaming infrastructures.
+<blockquote>🚀 Turn Your Digital Ideas into Powerful Business Solutions!
 Continue reading on Medium »</blockquote>
 
-<h3>6. Authentication and Compliance Hydration: An Architectural Review of High-Throughput Casino Nodes - <a href="https://medium.com/@jcbtqksr343/authentication-and-compliance-hydration-an-architectural-review-of-high-throughput-casino-nodes-ba9672059082?source=rss------web_development-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>5. Why Your Website Gets Visitors but No Enquiries: 7 Fixes That Work - <a href="https://medium.com/@vasptechsolutions/why-your-website-gets-visitors-but-no-enquiries-7-fixes-that-work-e25848444799?source=rss------web_development-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
-✍️ **posted by `Casinia`**
+✍️ **posted by `VASP Tech Solutions`**
 
-<blockquote>Exploring login orchestration, deposit validation, and cryptographic resilience in modern gaming infrastructures.
+<blockquote>The analytics look fine. Visitors come every day, some from Google, some from social media. And the phone stays quiet, the inbox stays…
 Continue reading on Medium »</blockquote>
 
-<h3>7. Authentication and Compliance Hydration: An Architectural Review of High-Throughput Casino Nodes - <a href="https://medium.com/@chasfrxzq83/authentication-and-compliance-hydration-an-architectural-review-of-high-throughput-casino-nodes-3d7ba04ba700?source=rss------web_development-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>6. Custom Website Development: Helping Businesses Build a Unique Online Identity - <a href="https://medium.com/@natizer28/custom-website-development-helping-businesses-build-a-unique-online-identity-e48da56bec2c?source=rss------web_development-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
-✍️ **posted by `Chicken Road`**
+✍️ **posted by `Natizer`**
 
-<blockquote>Exploring login orchestration, deposit validation, and cryptographic resilience in modern gaming infrastructures.
+<blockquote>Every business has its own identity, goals, and way of working. So why should every business website look the same? In today’s competitive…
 Continue reading on Medium »</blockquote>
 
-<h3>8. Stop Losing Orders to Typos: Address Autocomplete and Validation for Django Forms - <a href="https://medium.com/@andy_p_/stop-losing-orders-to-typos-address-autocomplete-and-validation-for-django-forms-594533f1450f?source=rss------web_development-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>7. WebSockets, Explained by Building a Live Chat in Spring Boot - <a href="https://medium.com/@abhi.m.abhijit/websockets-explained-by-building-a-live-chat-in-spring-boot-4ce3cc90262c?source=rss------web_development-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
-✍️ **posted by `Andrei Paraschiv`**
+✍️ **posted by `Abhijit Mondal Abhi`**
 
-<blockquote>Every sign-up or checkout form asks for an address. It is also the part of the form people find most tedious to fill in, and where most…
-Continue reading on Medium »</blockquote>
-
-<h3>9. What a Drupal 11 upgrade costs: the five things that decide it - <a href="https://medium.com/@orionweb.uk/what-a-drupal-11-upgrade-costs-the-five-things-that-decide-it-015f9ebdacb1?source=rss------web_development-5" target="_blank" rel="noopener noreferrer">link</a></h3>
-
-✍️ **posted by `Marios Ioannidis`**
-
-<blockquote>“What will the Drupal 11 upgrade cost?” usually gets the answer “it depends”, which helps nobody. It depends on five things, and you can…
+<blockquote>A phone-call analogy, one HTTP request, and a live chat you can build in 10 minutes
 Continue reading on Medium »</blockquote>
 
 <br/>
@@ -1148,182 +1161,183 @@ Continue reading on Medium »</blockquote>
 
 <br/>
 <h1><a href=https://medium.com/tag/mobile-app-development/recommended target="_blank" rel="noopener noreferrer">App Development</a></h1>
-<h3>1. Mockoon: Local Mock Server with HTTPS: Certificate Trust for Android and iOS - <a href="https://medium.com/@mobileatexxeta/mockoon-local-mock-server-with-https-certificate-trust-for-android-and-ios-37116bdb4fe4?source=rss------mobile_app_development-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>1. Transform Your Business with Innovative Web Development and AI Solutions - <a href="https://medium.com/@anayatglobalworks09/transform-your-business-with-innovative-web-development-and-ai-solutions-3db25543ae52?source=rss------mobile_app_development-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
-✍️ **posted by `Mobile@Exxeta`**
+✍️ **posted by `Anayatglobalworks`**
 
-<blockquote>Get the iOS Simulator and Android emulator to trust a local mock server without touching your app
+<blockquote>🚀 Turn Your Digital Ideas into Powerful Business Solutions!
 Continue reading on Medium »</blockquote>
 
-<h3>2. How IoT Helps Improve Reliability in Industrial Power Distribution Networks - <a href="https://medium.com/@eitworks3/how-iot-helps-improve-reliability-in-industrial-power-distribution-networks-4018eb36aa84?source=rss------mobile_app_development-5" target="_blank" rel="noopener noreferrer">link</a></h3>
-
-✍️ **posted by `Ethical Intelligent Technologies`**
-
-<blockquote>A single transformer fault can stop a production line, disturb a process that took hours to stabilise, and leave engineers piecing…
-Continue reading on Medium »</blockquote>
-
-<h3>3. The 2027 Checklist for Choosing a Mobile App Development Company in Dubai - <a href="https://medium.com/@esferasoftsolutionsdubai/the-2027-checklist-for-choosing-a-mobile-app-development-company-in-dubai-231dcb094d1e?source=rss------mobile_app_development-5" target="_blank" rel="noopener noreferrer">link</a></h3>
-
-✍️ **posted by `Esferasoftsolutionsdubai`**
-
-<blockquote>Choosing the right mobile app development partner can have a lasting impact on your business. From the first design concept to the final…
-Continue reading on Medium »</blockquote>
-
-<h3>4. How Much Does AI-Powered Healthcare Software Development Cost? - <a href="https://stellageorge9502.medium.com/how-much-does-ai-powered-healthcare-software-development-cost-2aea341ff998?source=rss------mobile_app_development-5" target="_blank" rel="noopener noreferrer">link</a></h3>
-
-✍️ **posted by `Stellageorge`**
-
-<blockquote>Artificial Intelligence is transforming the healthcare industry by improving patient care, automating medical processes, and helping…
-Continue reading on Medium »</blockquote>
-
-<h3>5. App Development in 2026: Why Your Business Can’t Afford to Skip It - <a href="https://medium.com/@namastetutechnology/app-development-in-2026-why-your-business-cant-afford-to-skip-it-421f3a183fe9?source=rss------mobile_app_development-5" target="_blank" rel="noopener noreferrer">link</a></h3>
-
-✍️ **posted by `NamastetuTechnologies - Digital Marketing Agency`**
-
-<blockquote>App Development in 2026: Why Your Business Can’t Afford to Skip It
-Continue reading on Medium »</blockquote>
-
-<h3>6. What Really Happens When You Write async and await - <a href="https://medium.com/codetodeploy/what-really-happens-when-you-write-async-and-await-e290096779f6?source=rss------mobile_app_development-5" target="_blank" rel="noopener noreferrer">link</a></h3>
-
-✍️ **posted by `Shikha`**
-
-<blockquote>Why your loading spinner freezes, even though your code is async
-Continue reading on CodeToDeploy »</blockquote>
-
-<h3>7. Google Play’s 2027 App Quality Rules for Developers - <a href="https://medium.com/@hey.saras01/google-plays-2027-app-quality-rules-for-developers-04e2100c61d9?source=rss------mobile_app_development-5" target="_blank" rel="noopener noreferrer">link</a></h3>
-
-✍️ **posted by `Saraswati`**
-
-<blockquote>Mobile apps are no longer used on one standard screen. People move between phones, unfolded devices, tablets, and multi-window layouts…
-Continue reading on Medium »</blockquote>
-
-<h3>8. Key Cost Factors in HIPAA-Compliant Appointment App Development - <a href="https://medium.com/@rrathnakar707/key-cost-factors-in-hipaa-compliant-appointment-app-development-c5e8fc40ac25?source=rss------mobile_app_development-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>2. Cost to Develop a Food Delivery App Like DoorDash in 2027 - <a href="https://medium.com/@rrathnakar707/cost-to-develop-a-food-delivery-app-like-doordash-in-2027-6cd10d7595a1?source=rss------mobile_app_development-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
 ✍️ **posted by `Rathnakar Reddy`**
 
-<blockquote>There is a need for good planning when developing a health-care appointment app, particularly one that deals with patient info. More and…
+<blockquote>With the growth of the food delivery industry (due to more customers wanting to order via mobile apps), companies such as DoorDash have…
+Continue reading on Medium »</blockquote>
+
+<h3>3. What Do Mobile App Development Companies in Abu Dhabi Charge Monthly? - <a href="https://medium.com/@jeffreyevans257/what-do-mobile-app-development-companies-in-abu-dhabi-charge-monthly-de24f939427c?source=rss------mobile_app_development-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+
+✍️ **posted by `Jeffreyevans`**
+
+<blockquote>Every month, the invoice arrives, and many business owners in Abu Dhabi stare at it and wonder what they are actually paying for. The app…
+Continue reading on Medium »</blockquote>
+
+<h3>4. 12 Android Memory Leaks That Survive Code Review (And How to Fix Them) - <a href="https://codewithmandyal.medium.com/12-android-memory-leaks-that-survive-code-review-and-how-to-fix-them-f256c86d22b7?source=rss------mobile_app_development-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+
+✍️ **posted by `Anil Kumar`**
+
+<blockquote>From Activity references to Compose side effects: 12 practical memory leak scenarios, with fixes you can copy.
+Continue reading on Medium »</blockquote>
+
+<h3>5. Building Your App in India: A Smart Buyer’s Guide to Choosing the Right Mobile App Partner - <a href="https://medium.com/@devherds-dubai/building-your-app-in-india-a-smart-buyers-guide-to-choosing-the-right-mobile-app-partner-ac8d3bcc3221?source=rss------mobile_app_development-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+
+✍️ **posted by `Devherds - Mobile App Development Company Dubai`**
+
+<blockquote>You have an app idea, a budget, and a deadline. What you don’t have yet is a team you can trust to build it. Thousands of businesses, from…
+Continue reading on Medium »</blockquote>
+
+<h3>6. Having an App Idea Doesn’t Mean You’re Ready to Build — and Building It Doesn’t Mean You’re Ready… - <a href="https://medium.com/@muhammadobaidtariq/having-an-app-idea-doesnt-mean-you-re-ready-to-build-and-building-it-doesn-t-mean-you-re-ready-e710550e2f25?source=rss------mobile_app_development-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+
+✍️ **posted by `Obaid Tariq`**
+
+<blockquote>There’s a sentence I keep seeing from founders, in different words, on every platform:
+Continue reading on Medium »</blockquote>
+
+<h3>7. AI Mobile App Development in the UK: On-Device, Cloud or Hybrid? - <a href="https://medium.com/@contact_54881/ai-mobile-app-development-in-the-uk-on-device-cloud-or-hybrid-5c2c7205626e?source=rss------mobile_app_development-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+
+✍️ **posted by `Mobiloitte UK`**
+
+<blockquote>How UK product teams can choose an AI processing architecture that works across devices, connectivity conditions and data-handling…
+Continue reading on Medium »</blockquote>
+
+<h3>8. How Custom Software and API Integrations Streamline Growing Businesses - <a href="https://medium.com/@akhileshpytech/how-custom-software-and-api-integrations-streamline-growing-businesses-005eb7727c1d?source=rss------mobile_app_development-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+
+✍️ **posted by `PyTech Digital`**
+
+<blockquote>As businesses grow, relying on disconnected spreadsheets, manual follow-ups, and rigid off-the-shelf tools often slows down daily…
 Continue reading on Medium »</blockquote>
 
 <br/>
 <h1><a href=https://medium.com/tag/android/recommended target="_blank" rel="noopener noreferrer">Android</a></h1>
-<h3>1. How I Got 2,000+ Organic Installs on Google Play in Less Than a Month — Without Spending on Ads - <a href="https://medium.com/@ya0285981/how-i-got-2-000-organic-installs-on-google-play-in-less-than-a-month-without-spending-on-ads-35e957e48fef?source=rss------android-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>1. Cómo conectar tu celular a la TV: Chromecast, cable y duplicar pantalla paso a paso - <a href="https://medium.com/@celularayuda/c%C3%B3mo-conectar-tu-celular-a-la-tv-chromecast-cable-y-duplicar-pantalla-paso-a-paso-e0c5ed99ae13?source=rss------android-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
-✍️ **posted by `Ashish yadav`**
+✍️ **posted by `CelularAyuda`**
 
-<blockquote>A real ASO success story: How I grew my indie Android app, Statusly, through organic discovery.
+<blockquote>Tres caminos para ver tu celular en la pantalla grande, y cómo elegir el tuyo en un minuto.
 Continue reading on Medium »</blockquote>
 
-<h3>2. Building Taku OS: Hacking the Operating System for the AI Era. - <a href="https://kennethnebolisa.medium.com/building-taku-os-hacking-the-operating-system-for-the-ai-era-62c4cd186c65?source=rss------android-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>2. Wondershare Dr.Fone 14.0.1.843 — Recover, Repair and Manage Your iPhone and Android from One App - <a href="https://medium.com/@mawto/wondershare-dr-fone-14-0-1-843-recover-repair-and-manage-your-iphone-and-android-from-one-app-84d116449382?source=rss------android-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
-✍️ **posted by `Chidume Kenneth Kenechukwu`**
+✍️ **posted by `MawtoLoad`**
 
-<blockquote>What if your smartphone had an AI agent that could interact with the operating system just like you do?
+<blockquote>Most of us have been there: a photo deleted by accident, a phone stuck on a boot loop, or a new phone waiting while years of chats and…
 Continue reading on Medium »</blockquote>
 
-<h3>3. I built a free sliding picture puzzle game for Android — 1,500 puzzles, offline - <a href="https://medium.com/@willi.amber.acoz/i-built-a-free-sliding-picture-puzzle-game-for-android-1-500-puzzles-offline-5936bf0de2f0?source=rss------android-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>3. Repair or Replace Your Phone? Run the Numbers First - <a href="https://medium.com/@ahmedghassan8/repair-or-replace-your-phone-run-the-numbers-first-b0a5a83fc13d?source=rss------android-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
-✍️ **posted by `Willi Amber Acoz`**
+✍️ **posted by `Ahmedghassan`**
 
-<blockquote>I built Tileloom: Picture Puzzles because I wanted a puzzle game that is quiet. There is no timer shouting at you and no rush to beat a…
+<blockquote>A cracked screen forces a decision most people make by gut feeling: pay for the repair, or put the money toward a new phone.
 Continue reading on Medium »</blockquote>
 
-<h3>4. BlackWire — Rethinking C2 Architecture for Android - <a href="https://amajax.medium.com/blackwire-rethinking-c2-architecture-for-android-7c2737bcc725?source=rss------android-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>4. Replacing Android File Transfer on macOS Without a Yearly Subscription: 5 Low-Level USB MTP Bugs in… - <a href="https://medium.com/@sawcer7/replacing-android-file-transfer-on-macos-without-a-yearly-subscription-5-low-level-usb-mtp-bugs-in-6115acaafaec?source=rss------android-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
-✍️ **posted by `jxroot`**
+✍️ **posted by `PrismResume`**
 
-<blockquote>Traditional Command-and-Control (C2) frameworks have historically been built around desktop operating systems, primarily Windows and Linux…
+<blockquote>Google quietly discontinued Android File Transfer, and on Apple Silicon Macs the old binary crashes whenever you plug in a modern phone…
 Continue reading on Medium »</blockquote>
 
-<h3>5. I built a free fruit-slicing arcade game for Android — 7 modes, offline - <a href="https://medium.com/@willi.amber.acoz/i-built-a-free-fruit-slicing-arcade-game-for-android-7-modes-offline-aff03bd43863?source=rss------android-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>5. Poco F9 Ultra (Songyuan) Authorize Edl Flash / HardBrick Fix. ✅ - <a href="https://medium.com/@xiaomi.shakib/poco-f9-ultra-songyuan-authorize-edl-flash-hardbrick-fix-f17b2c1baf0f?source=rss------android-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
-✍️ **posted by `Willi Amber Acoz`**
+✍️ **posted by `Shakibul Islam Shakib`**
 
-<blockquote>I built Fruit Fury: Blade Masters because I wanted a game that is simple to start and hard to put down.
+<blockquote>Service Booking :
+https://shakib.vip/en/booking
 Continue reading on Medium »</blockquote>
 
-<h3>6. I built a free 3D match-3 puzzle game for Android — 2,500 levels, offline - <a href="https://medium.com/@willi.amber.acoz/i-built-a-free-3d-match-3-puzzle-game-for-android-2-500-levels-offline-4a45737dbaba?source=rss------android-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>6. My app asked Google Play for a rating sheet 16 times in 90 days. Its last rating came on 4 October - <a href="https://medium.com/@azhar.great/my-app-asked-google-play-for-a-rating-sheet-16-times-in-90-days-its-last-rating-came-on-4-october-dc1239cf81af?source=rss------android-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
-✍️ **posted by `Willi Amber Acoz`**
+✍️ **posted by `Muhammad Azhar`**
 
-<blockquote>I made Harvest Grove Saga because I wanted a match-3 game that felt calm, not rushed. I like fruit puzzles, but many of them feel busy…
+<blockquote>Play’s In-App Review API never says whether a sheet appeared, so I logged every refusal instead: 229 of them, and most came from users who…
 Continue reading on Medium »</blockquote>
 
-<h3>7. The Five-Minute Expiry Audit Every App Owner Should Do Before Christmas - <a href="https://medium.com/@boomsoftware/the-five-minute-expiry-audit-every-app-owner-should-do-before-christmas-9f4fa25b0980?source=rss------android-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>7. Android ProfilingManager: How Developers Can Reduce App Crashes and Memory Issues - <a href="https://medium.com/@hey.saras01/android-profilingmanager-how-developers-can-reduce-app-crashes-and-memory-issues-94131416c1ae?source=rss------android-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
-✍️ **posted by `Boom Software`**
+✍️ **posted by `Saraswati`**
 
-<blockquote>Most of what keeps an app running sits quietly in the background on a timer. Memberships, certificates and keys all renew on dates set…
+<blockquote>A mobile app can work perfectly during development and still struggle after reaching real users. It may freeze when someone switches…
 Continue reading on Medium »</blockquote>
 
-<h3>8. Why Your Phone Battery Drains So Fast — and 10 Fixes That Actually Work - <a href="https://medium.com/@businessnexa/why-your-phone-battery-drains-so-fast-and-10-fixes-that-actually-work-dfa44c62cd7a?source=rss------android-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>8. iPhone 16 Pro vs. Samsung Galaxy S24 Ultra: Which Flagship Phone Wins? - <a href="https://medium.com/@saqib4u86/iphone-16-pro-vs-samsung-galaxy-s24-ultra-which-flagship-phone-wins-105bbcc7d83f?source=rss------android-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
-✍️ **posted by `Muhammad Khuram`**
+✍️ **posted by `SmartGearLab Tech`**
 
-<blockquote>Last Tuesday my phone was at 78% when I sat down for lunch. By three in the afternoon it was on 41%. I hadn’t watched any videos. I’d…
+<blockquote>Picking between the iPhone 16 Pro and the Samsung Galaxy S24 Ultra comes down to screen size, daily tools, and which ecosystem fits your…
 Continue reading on Medium »</blockquote>
 
-<h3>9. A Day of Boot Loops: Forcing a Pure Android 12 GSI onto a Lenovo Tab M10 - <a href="https://medium.com/@marco.starker/a-day-of-boot-loops-forcing-a-pure-android-12-gsi-onto-a-lenovo-tab-m10-d94048f5a87f?source=rss------android-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>9. How I Built and Shipped My First Android App Solo to Google Play (With Zero Ads) - <a href="https://medium.com/@oshishbarsagade/how-i-built-and-shipped-my-first-android-app-solo-to-google-play-with-zero-ads-8020ef78dd30?source=rss------android-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
-✍️ **posted by `Marco Starker`**
+✍️ **posted by `Oshish Barsagade `**
 
-<blockquote>Why a pure Android 12 GSI boot-looped on the Lenovo Tab M10 for a whole day — and why the fix was the opposite of what every guide online…
-Continue reading on Medium »</blockquote>
-
-<h3>10. iSGM ERASER PRO v1.0.0 Latest Version Download [2027] - <a href="https://medium.com/@gsmtoolslab/isgm-eraser-pro-v1-0-0-latest-version-download-2027-3fdab37523dd?source=rss------android-5" target="_blank" rel="noopener noreferrer">link</a></h3>
-
-✍️ **posted by `Gsmtoolslab`**
-
-<blockquote>Facing iPhone erase errors, device detection issues, or recovery problems? iSGM ERASER PRO v1.0.0 helps Android users send erase requests…
+<blockquote>The real stack, real costs, and the 4 unexpected bugs that hit me on Day 1 of Google Play Closed Testing.
 Continue reading on Medium »</blockquote>
 
 <br/>
 <h1><a href=https://medium.com/tag/ios/recommended target="_blank" rel="noopener noreferrer">IOS</a></h1>
-<h3>1. Why I Stopped Deleting Screenshots Blindly — and Built a Better Way to Use the Photos I Keep - <a href="https://medium.com/@jellyoffice/why-i-stopped-deleting-screenshots-blindly-and-built-a-better-way-to-use-the-photos-i-keep-a80eef1f44e2?source=rss------ios-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>1. How to Rank Higher on the App Store: 7 Fixes for Solo Developers (2026) - <a href="https://medium.com/@dikshitmahanot2005/how-to-rank-higher-on-the-app-store-7-fixes-for-solo-developers-2026-18c594ec8317?source=rss------ios-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
-✍️ **posted by `Jelly Office`**
+✍️ **posted by `Dikshit mahanot`**
 
-<blockquote>I opened Photos the other day and scrolled back through the year. Somewhere around March, the trip photos stopped being the point. A…
+<blockquote>ASO checklist for solo devs: keywords, subtitle, screenshots, localization and competitor tracking. Seven fixes you can ship this weekend.
 Continue reading on Medium »</blockquote>
 
-<h3>2. The Best Joist & Housecall Pro Alternatives for Solo Contractors in 2026 - <a href="https://medium.com/@hisansui/the-best-joist-housecall-pro-alternatives-for-solo-contractors-in-2026-ab8682fb3a8e?source=rss------ios-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>2. Instagram-style stories for your website and native iOS/Android apps (open source, self-hosted) - <a href="https://medium.com/@dmw2007/instagram-style-stories-for-your-website-and-native-ios-android-apps-open-source-self-hosted-e16774af45d4?source=rss------ios-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+
+✍️ **posted by `Ido Lempert`**
+
+<blockquote>Stories bars and promo banners are in every big shopping app. If you want them in your own website and mobile app, the usual answer is a…
+Continue reading on Medium »</blockquote>
+
+<h3>3. Pigeon in Flutter: Type-Safe Native APIs, Internals, and Trade-offs - <a href="https://medium.com/@afridi.khondakar/pigeon-in-flutter-type-safe-native-apis-internals-and-trade-offs-01da07bc2ca1?source=rss------ios-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+
+✍️ **posted by `Khondakar Afridi`**
+
+<blockquote>A technical introduction to Pigeon for Flutter engineers: the generated contract, the runtime model, workflow automation, and the…
+Continue reading on Medium »</blockquote>
+
+<h3>4. Building Instagram-Grade Reels in Flutter and React Native - <a href="https://medium.com/@iam.umairimran/building-instagram-grade-reels-in-flutter-and-react-native-c78df98c0e27?source=rss------ios-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+
+✍️ **posted by `Umair Hashmi`**
+
+<blockquote>A field guide to the preloading, caching, offline playback and native engines behind short video that starts before your thumb leaves the…
+Continue reading on Medium »</blockquote>
+
+<h3>5. I Read 4,175 Blood Pressure App Reviews. Here’s What Users Hate Most. - <a href="https://medium.com/cardilog/i-read-4-175-blood-pressure-app-reviews-heres-what-users-hate-most-f94c37629687?source=rss------ios-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+
+✍️ **posted by `Sneh Patel`**
+
+<blockquote>Paywalls, broken Bluetooth, hidden subscriptions and apps that falsely claim your iPhone can measure blood pressure.
+Continue reading on CardiLog »</blockquote>
+
+<h3>6. One Build Setting Quietly Moved Our Image Processing to the Main Thread - <a href="https://medium.com/ios-lab/one-build-setting-quietly-moved-our-image-processing-to-the-main-thread-945d38a7734c?source=rss------ios-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+
+✍️ **posted by `Agus Adi Pranata`**
+
+<blockquote>The PR was tiny. Two lines in the project file, both build settings, both under Swift Compiler — Concurrency:
+Continue reading on iOS Lab »</blockquote>
+
+<h3>7. Best CompanyCam Alternatives & Competitors for Solo Contractors in 2026 - <a href="https://medium.com/@hisansui/best-companycam-alternatives-competitors-for-solo-contractors-in-2026-08e803f73369?source=rss------ios-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
 ✍️ **posted by `Hisansui`**
 
-<blockquote>Why 1-truck handymen, plumbers, electricians, and painters are ditching $150/month dispatch suites — and how to get estimates signed in…
+<blockquote>Why 1-to-2 truck plumbers, handymen, electricians, and roof repair pros are combining Before/After photo proof, 15-second voice estimates…
 Continue reading on Medium »</blockquote>
 
-<h3>3. The Five-Minute Expiry Audit Every App Owner Should Do Before Christmas - <a href="https://medium.com/@boomsoftware/the-five-minute-expiry-audit-every-app-owner-should-do-before-christmas-9f4fa25b0980?source=rss------ios-5" target="_blank" rel="noopener noreferrer">link</a></h3>
+<h3>8. One Tiny iPhone Widget Changed How I Watch My Claude Limits - <a href="https://medium.com/cross-commit/one-tiny-iphone-widget-changed-how-i-watch-my-claude-limits-7f4ace0049e4?source=rss------ios-5" target="_blank" rel="noopener noreferrer">link</a></h3>
 
-✍️ **posted by `Boom Software`**
+✍️ **posted by `Jerry PM`**
 
-<blockquote>Most of what keeps an app running sits quietly in the background on a timer. Memberships, certificates and keys all renew on dates set…
-Continue reading on Medium »</blockquote>
-
-<h3>4. FFIgen and JNIgen Are Stable: Calling Native APIs from Dart Without Method Channels - <a href="https://medium.com/@sharmanaresh272/ffigen-and-jnigen-are-stable-calling-native-apis-from-dart-without-method-channels-90683a3ce426?source=rss------ios-5" target="_blank" rel="noopener noreferrer">link</a></h3>
-
-✍️ **posted by `Naresh Sharma`**
-
-<blockquote>A before and after of showing an Android Toast, and what you take on when you drop the channel
-Continue reading on Medium »</blockquote>
-
-<h3>5. Handle Video Playback Events With Modern Swift Concurrency - <a href="https://medium.com/@programmingpassion/handle-video-playback-events-with-modern-swift-concurrency-cd577908aca2?source=rss------ios-5" target="_blank" rel="noopener noreferrer">link</a></h3>
-
-✍️ **posted by `Programming passion`**
-
-<blockquote>Customized video player in SwiftUI, Part 2: load, play and recover with async/await, async sequences and the main actor.
-Continue reading on Medium »</blockquote>
-
-<h3>6. Hill Climb Racing Mod iOS: Unlimited Money on iPhone (2027 Guide) - <a href="https://medium.com/@info.hcrma/hill-climb-racing-mod-ios-unlimited-money-on-iphone-2027-guide-2ae917f46cf6?source=rss------ios-5" target="_blank" rel="noopener noreferrer">link</a></h3>
-
-✍️ **posted by `Info Hill Climb Racing Mod Apk`**
-
-<blockquote>Everything unlocked on iOS — the right way to get the mod running on your iPhone.
-Continue reading on Medium »</blockquote>
-
-<h3>7. The Empty Lunchbox Problem: Nullables in Kotlin, Optionals in Swift - <a href="https://medium.com/@iboudhayan/the-empty-lunchbox-problem-nullables-in-kotlin-optionals-in-swift-3060d15f6f33?source=rss------ios-5" target="_blank" rel="noopener noreferrer">link</a></h3>
-
-✍️ **posted by `Boudhayan Biswas`**
-
-<blockquote>The Android ↔ iOS Phrasebook, Part 2: same fear of missing food, different lid
-Continue reading on Medium »</blockquote>
+<blockquote>And why I try to use every token before the week resets.
+Continue reading on Cross Commit »</blockquote>
 
